@@ -48,7 +48,7 @@ After attorney sign-off, delete that class from the `<body>` tag in `index.html`
 
 Tagged items:
 - Footer disclaimer (both pages)
-- How we publish: the three-path comparison heading, the paths footnote, the "What you keep" heading, the writer's share bullet, the reversion bullet ("A way home"), the helper text under "What are you submitting?", the submission notice under the button, and FAQ items 1, 2, 5, 6, 8 and 11
+- How we publish: the hero paragraph; the three-path comparison heading; "What our share pays for"; the paths footnote; the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1, 2, 3, 4, 5, 6, 8, 10, and 12
 
 ## Palette and values
 
@@ -113,38 +113,53 @@ Each photo is one `<img>` tag. Drop a file with the same name into `assets/` (or
 
 ## Placeholders
 
-Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HTML for `class="ph"` to find them all.
+Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HTML for `class="ph"` to find them all. Each one waits on a decision (fee schedule, agreement terms, entity, vendors), not on copywriting.
 
 | Placeholder | Where |
 |---|---|
-| `[X weeks]` | How we publish: step 1, "We listen or read" step, submission thank-you message, FAQ 12 |
-| `[X%]` (three) | Paths table and mobile cards, "Your share" |
-| `[Fee structure]` (two) | Paths table, "Pure Candor earns" for Guided and Shared |
-| `[Flat fee]` | Paths table, "Pure Candor earns" for Self-directed |
-| `[PURE CANDOR SPLIT / FEE SCHEDULE]` | Paths footnote |
-| `[OTHER SOCIETIES]` | What we do, first item |
-| `[TERRITORIES]` | What we do, second item |
-| `[TERM]`, `[PERIOD]` | What you keep, "A way home" |
-| `[PERIOD]` | FAQ 10 |
-| `[OTHER EXCLUSIONS]` | Fit section, "Not a fit right now" |
-| `[REVERSION TERMS]` | FAQ 1 and FAQ 8 |
+| `[ADMIN FEE BY PATH]` | How we publish: hero paragraph; paths table and cards, "Pure Candor earns" (Guided, Shared) |
+| `[ADMIN-ONLY FEE]` | Paths table and cards, "Pure Candor earns" (Self-directed) |
+| `[INCOME BASE]` | Paths table and cards: "Your share of [INCOME BASE]" and every "Pure Candor earns" cell |
+| `[X%]` (three) | Paths table and cards, "Your share" |
+| `[PATHS WITH PITCHING]` | "What our share pays for"; What we do, pitching item |
+| `[SERVICES BY PATH]` | "What our share pays for"; What we do, pitching item; "Pure Candor earns" (Shared) |
+| `[PURE CANDOR SPLIT / FEE SCHEDULE]` | Paths footnote; FAQ 2 |
+| `[RECOUPMENT TERMS]` | Paths footnote |
+| `[APPROVAL LIST]` | What we do, pitching item; What you keep, "Final say"; FAQ 4 |
+| `[OTHER SOCIETIES]` | What we do, registration item |
+| `[TERRITORIES]` | What we do, collection item |
+| `[REVERSION TERMS]` | What you keep, "A way home"; FAQ 1; FAQ 8 |
+| `[PERIOD]` | Step 3; What you keep, "A way home"; FAQ 11 |
+| `[COLLECTION PERIOD]` | FAQ 8 |
+| `[AUDIT TERMS]` | FAQ 11 |
+| `[PAYMENT TERMS]` | FAQ 11 |
 | `[FEE POLICY]` | FAQ 5 |
 | `[TERMS]` | FAQ 7 |
 | `[FORMAT TERMS]` | FAQ 9 |
-| `[PAYMENT TERMS]` | FAQ 10 |
-| `[REVIEW PERIOD]` | FAQ 11 |
+| `[AI POLICY]` | FAQ 10 (AI) |
+| `[REVIEW PERIOD]` | FAQ 12 |
+| `[X weeks]` | Step 1; "We listen or read" step; submission thank-you message; FAQ 13 (all "We aim to reply within") |
+| `[OTHER EXCLUSIONS]` | Fit section, "Not a fit right now" |
 | `[SUBMISSION TERMS: …]` | Submission notice under "Send my work" |
 | `[CONFIRM]` | Helper text under "What are you submitting?" |
-| `[CONTACT EMAIL]` | Footer "Contact" link (both pages): shown next to the link and used in `href="mailto:[CONTACT EMAIL]"` |
-| `[NEWSLETTER NAME]` | Home, newsletter label |
+| `[CREDIT FORMAT]` (three) | Home, Now playing credits, e.g. "Lyrics: Channel'n · Music made with AI tools" for AI-assisted releases |
+| `[PUBLISHER OF RECORD]` (three) | Home, Now playing credits. Show "Pure Candor" only after the writer agreement is signed and the work is registered with Pure Candor as publisher |
+| `[MASTER OWNER CONTACT]` | Home, line under Now playing |
 | `[STREAMING LINK]` (three) | Home, Now playing: one per release (Listen buttons go nowhere until set) |
 | `[SONG TITLE]` (two) | Home, Now playing: unreleased rows |
+| `[NEWSLETTER NAME]` | Home: newsletter label and newsletter consent line |
+| `[a trade name of]`, `[ENTITY LEGAL NAME]` | Footer disclaimer, both pages |
+| `[ENTITY LEGAL NAME]` | Footer copyright line, both pages |
+| `[CONTACT EMAIL]` | Footer "Contact" link (both pages): shown next to the link and used in `href="mailto:[CONTACT EMAIL]"` |
 | `[SITE URL]` | Both pages, in the `og:url`, `og:image` and `twitter:image` meta tags (not visible on the page) |
 | `[MAILING ADDRESS]` | TODO comment above the newsletter form: required in every newsletter email footer, with an unsubscribe link |
 
+Not on these pages (for the privacy page and the agreement): `[VENDOR LIST]`, `[RETENTION PERIOD]`, `[SERVICE PERIOD]`, `[PITCH REPORT TERMS]`.
+
 Also still to set:
+- The **License** buttons in Now playing are hidden (`hidden` attribute) until the writer agreement is signed. Remove `hidden` on each to show them.
 - "Coming soon" cards under **Numbers you can check** point to `#` and carry `aria-disabled="true"`. Replace each `href`, remove `aria-disabled` and the "Coming soon" tag.
-- Every form has `data-endpoint="TODO"`. The three interest forms (Poetry, Books, Podcasts) share one list, `data-list="format-interest"`, segmented by their hidden `format` value. See the TODO at the top of `js/main.js` for what the backend must do.
+- Every form has `data-endpoint="TODO"`. The three interest forms (Poetry, Books, Podcasts) share one list, `data-list="format-interest"`, segmented by their hidden `format` value. That list must never be merged into the newsletter list or used for anything else. See the TODO at the top of `js/main.js` for what the backend must do.
 
 ## Pages not built
 
@@ -155,4 +170,4 @@ Linked with relative paths, but the files do not exist yet:
 - `license.html`
 - `royalties.html`
 - `privacy.html`
-- `terms.html`
+- `terms.html` (footer link removed until it exists)

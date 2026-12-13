@@ -4,6 +4,8 @@
  *   1. Newsletter: store the email, send a confirmation email (double opt-in), honour unsubscribe.
  *   2. Interest forms: store the email with its "format" value (Poetry, Books or Podcasts) and
  *      email that list when the format opens.
+ *      RULE: the format-interest list is never merged into the newsletter list or used for
+ *      anything else. The site promises "We'll only use your email to tell you when this opens."
  *   3. Submission form: validate every field again on the server, store the submission,
  *      send an acknowledgement email, and notify the Pure Candor team.
  *   4. All forms: spam protection (honeypot or rate limiting), HTTPS only, and a privacy
@@ -68,6 +70,21 @@
   bindConditional('s-format', 's-pro-field', 'Songs');
   bindConditional('s-deal', 's-deal-details-field', 'Yes');
 
+  /* AI question: show "Which parts, and which tools?" only when Yes is chosen */
+  (function () {
+    var target = document.getElementById('s-ai-details-field');
+    var radios = document.querySelectorAll('input[name="ai_used"]');
+    if (!target || !radios.length) { return; }
+    function update() {
+      var yes = document.getElementById('s-ai-yes');
+      var show = !!(yes && yes.checked);
+      target.hidden = !show;
+      target.querySelectorAll('input, select, textarea').forEach(function (el) { el.disabled = !show; });
+    }
+    radios.forEach(function (r) { r.addEventListener('change', update); });
+    update();
+  })();
+
   /* ---------- Front-end validation and success messages ---------- */
   function errorFor(field) {
     var id = field.getAttribute('aria-describedby');
@@ -124,7 +141,7 @@
       var success = btn.closest('[id]');
       if (!form) { return; }
       form.reset();
-      form.querySelectorAll('select').forEach(function (s) { s.dispatchEvent(new Event('change')); });
+      form.querySelectorAll('select, input[type="radio"]').forEach(function (s) { s.dispatchEvent(new Event('change')); });
       success.hidden = true;
       form.hidden = false;
       var first = form.querySelector('input, select, textarea');

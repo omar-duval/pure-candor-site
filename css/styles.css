@@ -470,3 +470,16 @@ mark.ph {
 .on-dark .legal-flag { color: var(--color-flag-on-dark); }
 .on-dark a:not(.btn) { color: var(--color-on-dark); }
 .on-dark a:not(.btn):hover { color: var(--color-on-dark-2); }
+.catalog__note { margin-top: var(--space-4); font-size: var(--text-small); color: var(--color-text-2); }
+.on-accent .legal-flag { color: var(--color-flag-on-dark); }
+.share-pays { margin-top: var(--space-6); padding: var(--space-5); border: 1px solid var(--color-rule-strong); max-width: 880px; }
+.share-pays h3 { font-size: 18px; font-weight: 600; margin-bottom: var(--space-2); }
+.share-pays p { font-size: var(--text-small); color: var(--color-text-2); }
+fieldset.choice { border: 0; margin: 0; padding: 0; min-width: 0; }
+.choice legend { padding: 0; margin-bottom: 6px; }
+.choice__row { display: flex; flex-wrap: wrap; gap: var(--space-5); }
+.choice__opt { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; font-size: var(--text-small); cursor: pointer; }
+.choice__opt input { width: 22px; height: 22px; margin: 0; accent-color: var(--color-accent); }
+.faq__a ul { margin: var(--space-3) 0; padding-left: 20px; display: flex; flex-direction: column; gap: var(--space-2); }
+.faq__a p + p { margin-top: var(--space-3); }
+.check .legal-flag { align-self: center; }

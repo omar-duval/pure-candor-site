@@ -39,7 +39,7 @@
     <div class="hero__main">
       <p class="eyebrow">Independent publishing for authentic voices</p>
       <h1 class="hero__title" id="hero-title">Amplify every <span class="nowrap"><svg class="wave wave--l" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></svg><em>voice.</em><svg class="wave wave--r" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><g transform="translate(26 0) scale(-1 1)"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></g></svg></span></h1>
-      <p class="hero__lede lede">Pure Candor publishes songs, poetry, books, and podcasts from creators with something to say. We begin with music and grow from there. Creators keep control, and the work reaches the people who want to hear it.</p>
+      <p class="hero__lede lede">Pure Candor publishes songs, poetry, books, and podcasts from creators with something to say. We begin with music and grow from there. Creators keep a say in how their work is used, set out in a plain-language agreement, and we work to get it in front of the people who want to hear it.</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="#catalog">Listen now</a>
         <a class="btn btn--outline" href="how-we-publish.html">Publish with us →</a>
@@ -66,7 +66,7 @@
       <ul class="rule-list">
         <li><h3>A point of view, not a formula.</h3><p>We look for work with a distinct voice, whatever the format or genre.</p></li>
         <li><h3>Conversation is the point.</h3><p>Art starts conversations across cultures and communities. We publish work that does.</p></li>
-        <li><h3>Heard by the right people.</h3><p>Registration, collection, and placement, so the work reaches listeners, readers, and licensors.</p></li>
+        <li><h3>Heard by the right people.</h3><p>Registration, collection, and placement, so the work reaches listeners, readers, and licensees.</p></li>
       </ul>
     </div>
   </section>
@@ -82,37 +82,41 @@
           <li class="release">
             <div>
               <span class="release__title">Tears of Fear</span>
-              <span class="release__credit mono">w. Channel’n · pub. Pure Candor</span>
+              <span class="release__credit mono"><mark class="ph">[CREDIT FORMAT]</mark> · pub. <mark class="ph">[PUBLISHER OF RECORD]</mark></span>
             </div>
             <div class="release__actions">
               <a class="btn btn--ink btn--sm" href="#" aria-disabled="true">Listen<span class="visually-hidden"> to Tears of Fear</span></a>
-              <a class="btn btn--outline btn--sm" href="license.html">License<span class="visually-hidden"> Tears of Fear</span></a>
+              <!-- License button hidden until the writer agreement is signed. To show it, remove the "hidden" attribute. -->
+              <a class="btn btn--outline btn--sm" href="license.html" hidden>License<span class="visually-hidden"> Tears of Fear</span></a>
               <mark class="ph">[STREAMING LINK]</mark>
             </div>
           </li>
           <li class="release">
             <div>
               <span class="release__title"><mark class="ph">[SONG TITLE]</mark></span>
-              <span class="release__credit mono">w. Channel’n · pub. Pure Candor</span>
+              <span class="release__credit mono"><mark class="ph">[CREDIT FORMAT]</mark> · pub. <mark class="ph">[PUBLISHER OF RECORD]</mark></span>
             </div>
             <div class="release__actions">
               <a class="btn btn--ink btn--sm" href="#" aria-disabled="true">Listen<span class="visually-hidden"> to an upcoming song</span></a>
-              <a class="btn btn--outline btn--sm" href="license.html">License<span class="visually-hidden"> an upcoming song</span></a>
+              <!-- License button hidden until the writer agreement is signed. To show it, remove the "hidden" attribute. -->
+              <a class="btn btn--outline btn--sm" href="license.html" hidden>License<span class="visually-hidden"> an upcoming song</span></a>
               <mark class="ph">[STREAMING LINK]</mark>
             </div>
           </li>
           <li class="release">
             <div>
               <span class="release__title"><mark class="ph">[SONG TITLE]</mark></span>
-              <span class="release__credit mono">w. Channel’n · pub. Pure Candor</span>
+              <span class="release__credit mono"><mark class="ph">[CREDIT FORMAT]</mark> · pub. <mark class="ph">[PUBLISHER OF RECORD]</mark></span>
             </div>
             <div class="release__actions">
               <a class="btn btn--ink btn--sm" href="#" aria-disabled="true">Listen<span class="visually-hidden"> to an upcoming song</span></a>
-              <a class="btn btn--outline btn--sm" href="license.html">License<span class="visually-hidden"> an upcoming song</span></a>
+              <!-- License button hidden until the writer agreement is signed. To show it, remove the "hidden" attribute. -->
+              <a class="btn btn--outline btn--sm" href="license.html" hidden>License<span class="visually-hidden"> an upcoming song</span></a>
               <mark class="ph">[STREAMING LINK]</mark>
             </div>
           </li>
         </ul>
+        <p class="catalog__note">Licenses cover the song (the composition). For the recording, contact <mark class="ph">[MASTER OWNER CONTACT]</mark>.</p>
         <p class="catalog__more">More voices are on the way.</p>
       </div>
       <!-- Swap the photo by replacing assets/hero-mood.jpg (or change the src below). -->
@@ -212,7 +216,7 @@
         <h2 class="creators__title" id="creators-title">Your voice. <em class="nowrap">Your terms.</em></h2>
       </div>
       <div class="creators__body">
-        <p>Pick how much you take on, and keep more as you do.</p>
+        <p>Pick how much you take on. Taking on more can raise your share, along with your costs and risk.</p>
         <a class="btn btn--light" href="how-we-publish.html">See how it works →</a>
       </div>
     </div>
@@ -237,7 +241,7 @@
         </div>
         <button class="btn btn--ink" type="submit">Subscribe</button>
       </form>
-      <p class="form-note" id="nl-note">By subscribing, you agree to receive emails from Pure Candor Publishing. Unsubscribe any time.</p>
+      <p class="form-note" id="nl-note">By subscribing, you agree to receive <mark class="ph">[NEWSLETTER NAME]</mark> and occasional news from Pure Candor Publishing. Unsubscribe any time. See our <a href="privacy.html">Privacy page</a>.</p>
       <p class="form-success" id="news-ok" role="status" hidden>Thanks. You’re on the list.</p>
       </div>
     </div>
@@ -260,9 +264,10 @@
     </div>
   </div>
   <div class="footer__disclaimer container">
-    <p>Pure Candor Publishing provides publishing, administration, marketing, and education services. Information on this site is general and is not legal, tax, or financial advice. Examples are illustrations, not offers or guarantees of income. Your rights and terms are set only by a written agreement signed by both parties, and we encourage you to have an independent attorney review it before you sign. <span class="legal-flag">Needs legal review</span></p>
+    <p>Pure Candor Publishing provides publishing, administration, marketing, and education services. Information on this site is general and is not legal, tax, or financial advice. Examples are illustrations, not offers or guarantees of income. Your rights and terms are set only by a written agreement signed by both parties, and we encourage you to have an independent attorney review it before you sign. Pure Candor Publishing is <mark class="ph">[a trade name of]</mark> <mark class="ph">[ENTITY LEGAL NAME]</mark>, an Ohio limited liability company. <span class="legal-flag">Needs legal review</span></p>
   </div>
-  <p class="footer__legal container">© 2026 Pure Candor Publishing · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+  <!-- Terms link removed until terms.html exists. -->
+  <p class="footer__legal container">© 2026 <mark class="ph">[ENTITY LEGAL NAME]</mark> · <a href="privacy.html">Privacy</a></p>
 </footer>
 <script src="js/main.js"></script>
 </body>
