@@ -431,3 +431,6 @@ mark.ph {
 .faq__q[aria-expanded="true"] .faq__icon::after { display: none; }
 .faq__a { padding: 0 0 20px; max-width: 760px; color: var(--color-text-2); }
 .faq__a[hidden] { display: none; }
+
+/* Utility */
+.pb-section { padding-bottom: var(--section-y); }
