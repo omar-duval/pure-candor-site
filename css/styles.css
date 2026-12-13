@@ -433,4 +433,6 @@ mark.ph {
 .faq__a[hidden] { display: none; }
 
 /* Utility */
+.nowrap { white-space: nowrap; }
 .pb-section { padding-bottom: var(--section-y); }
+.submit-success .btn { margin-top: var(--space-5); }
