@@ -75,7 +75,7 @@
 /* ---------- Base ---------- */
 [hidden] { display: none !important; }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: 24px; }
+html { scroll-padding-top: calc(var(--header-h, 82px) + 16px); }
 body {
   margin: 0;
   background: var(--color-paper);
@@ -189,16 +189,23 @@ mark.ph {
 @media (min-width: 640px) { .logo--footer { --logo-size: 40px; } }
 
 /* ---------- Header ---------- */
-.site-header { border-bottom: 1px solid var(--color-rule-strong); }
+.site-header {
+  /* Sticky on every screen size. main.js keeps --header-h in step so in-page links land below it. */
+  position: sticky; top: 0; z-index: 50;
+  background: var(--color-paper);
+  border-bottom: 1px solid var(--color-rule-strong);
+}
 .nav {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: var(--space-4); padding-block: 18px;
+  gap: var(--space-2) var(--space-4); padding-block: 10px;
 }
+@media (min-width: 640px) { .nav { gap: var(--space-4); padding-block: 18px; } }
 .nav__links {
   display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) 22px;
   margin: 0; padding: 0; list-style: none; font-size: var(--text-small);
 }
 .nav__links a:not(.btn) { text-decoration: none; display: inline-block; padding-block: 10px; }
+@media (max-width: 639px) { .nav__links { gap: 0 18px; } }
 .nav__links a[aria-current="page"] { font-weight: 600; }
 .nav__links .btn { min-height: 44px; padding: 0 18px; font-size: var(--text-small); }
 @media (min-width: 1024px) { .nav__links { gap: var(--space-2) 28px; } }

@@ -14,6 +14,15 @@
 (function () {
   'use strict';
 
+  /* ---------- Sticky header: keep in-page links from landing under it ---------- */
+  var header = document.querySelector('.site-header');
+  function setHeaderHeight() {
+    if (header) { document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px'); }
+  }
+  setHeaderHeight();
+  window.addEventListener('resize', setHeaderHeight);
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setHeaderHeight); }
+
   /* ---------- Image slots: show the CSS fallback block if a photo is missing ---------- */
   document.querySelectorAll('.photo-slot img').forEach(function (img) {
     var slot = img.closest('.photo-slot');
