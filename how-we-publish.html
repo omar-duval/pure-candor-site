@@ -113,7 +113,7 @@
           </dl>
         </article>
       </div>
-    <p class="footnote">Illustrative splits only. Your exact terms are set in your agreement. <mark class="ph">[PURE CANDOR SPLIT / FEE SCHEDULE]</mark></p>
+    <p class="footnote">Illustrative only. Splits, fees, and services are set in your signed agreement: <mark class="ph">[PURE CANDOR SPLIT / FEE SCHEDULE]</mark>. Taking on more responsibility can raise your share. It also raises your costs, workload, and risk. Pure Candor does not guarantee income, placements, or audience growth on any path. <span class="legal-flag">Needs legal review</span></p>
   </section>
 
   <!-- 4. Evidence -->
@@ -142,9 +142,9 @@
       <div>
         <h2 class="h3">What you keep, in all three paths <span class="legal-flag">Needs legal review</span></h2>
         <ul class="tick-list">
-          <!-- Removed pending legal review: "Your full writer's share. We never take a cut of it."
-               Whether the writer's share is untouched can differ by path and by agreement,
-               so the line stays out until counsel confirms it for every path. -->
+          <!-- Revision 2: the earlier line "Your full writer's share. We never take a cut of it." is replaced
+               by the narrower bullet below, limited to PRO performance royalties. Draft for attorney review. -->
+          <li><strong>Your writer’s share</strong> of performance royalties, paid to you directly by your PRO. We don’t collect it or take a cut of it. <span class="legal-flag">Needs legal review</span></li>
           <li><strong>Final say</strong> on edits, adaptations, and every placement.</li>
           <li><strong>Your recordings.</strong> We publish the work, not your masters.</li>
           <li><strong>A way home.</strong> Our share reverts to you after <mark class="ph">[TERM]</mark>, with statements every <mark class="ph">[PERIOD]</mark>. <span class="legal-flag">Needs legal review</span></li>
@@ -191,7 +191,7 @@
   <section class="section container" aria-labelledby="strip-title">
     <h2 class="h3" id="strip-title">From submission to signing</h2>
     <ol class="strip">
-      <li><h3>You submit</h3><p>A link to the work and a few lines on where it comes from.</p></li>
+      <li><h3>You submit</h3><p>A link to the work and a few lines about it.</p></li>
       <li><h3>We listen or read</h3><p>Every submission gets a reply within <mark class="ph">[X weeks]</mark>.</p></li>
       <li><h3>We talk</h3><p>A conversation about your work, your goals and your rights.</p></li>
       <li><h3>You decide</h3><p>A plain-language agreement. Take it to your own lawyer first.</p></li>
@@ -226,7 +226,7 @@
             </div>
             <div class="field" id="s-format-field">
               <label for="s-format">What are you submitting?</label>
-              <select class="select" id="s-format" name="format" required aria-describedby="s-format-err"><option>Songs</option><option>Poetry</option><option>Book</option><option>Podcast</option><option>Other</option></select>
+              <select class="select" id="s-format" name="format" required aria-describedby="s-format-err s-format-help"><option>Songs</option><option>Poetry</option><option>Book</option><option>Podcast</option><option>Other</option></select><span class="field-help" id="s-format-help">We’re opening with songs. For poetry, books, and podcasts, we review submissions as those programs open. <mark class="ph">[CONFIRM]</mark> <span class="legal-flag">Needs legal review</span></span>
               <span class="field-error" id="s-format-err" aria-live="polite"></span>
             </div>
             <div class="field" id="s-link-field">
@@ -261,7 +261,10 @@
               </div>
               <span class="field-error" id="s-rights-err" aria-live="polite"></span>
             </div>
-            <div class="span-2"><button class="btn btn--primary" type="submit">Send my work</button></div>
+            <div class="span-2">
+              <button class="btn btn--primary" type="submit" aria-describedby="s-notice">Send my work</button>
+              <p class="form-note" id="s-notice">Sending your work does not create an agreement, and we can’t promise a reply, an offer, or a placement. You keep all rights in what you send. We use it only to evaluate it. Please don’t send anything you aren’t free to share. <mark class="ph">[SUBMISSION TERMS: attorney to confirm, including how similar works and ideas are handled.]</mark> See our <a href="privacy.html">Privacy page</a>. <span class="legal-flag">Needs legal review</span></p>
+            </div>
           </div>
         </form>
         <div class="submit-success" id="submit-ok" role="status" hidden>
@@ -278,24 +281,52 @@
     <h2 class="h3" id="faq-title">Straight answers</h2>
     <div class="faq">
       <div class="faq__item">
-        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1"><span>Do I give up my copyright?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__a" id="faq-1" hidden><p>Not your writer’s share, ever. In a co-publishing deal we co-own the publisher’s share with you for the term. When the term ends, it comes back to you: <mark class="ph">[REVERSION TERMS]</mark>. <span class="legal-flag">Needs legal review</span></p></div>
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1"><span>Do I give up my copyright? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-1" hidden><p>It depends on your path and format, and your agreement spells it out before you sign. In a typical music co-publishing deal, you keep your writer’s share and share ownership of the publisher’s share with us for the term. When the term ends, our share comes back to you: <mark class="ph">[REVERSION TERMS]</mark>. Nothing transfers until you sign.</p></div>
       </div>
       <div class="faq__item">
-        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2"><span>Do you own my recordings?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__a" id="faq-2" hidden><p>No. We publish the underlying work. Your masters stay with you or your label.</p></div>
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2"><span>What are the writer’s share and the publisher’s share? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-2" hidden><p>Every song’s publishing income has two halves. The writer’s share belongs to the people who wrote the song, and your performing rights organization (PRO) pays it to you directly. We don’t collect it or take a cut of it. The publisher’s share belongs to whoever publishes the song, and in a co-publishing deal you and the publisher divide it. Your agreement sets the exact split.</p></div>
       </div>
       <div class="faq__item">
-        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3"><span>Do I pay anything to join? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__a" id="faq-3" hidden><p><mark class="ph">[FEE POLICY: state what is charged, what it covers, and that fees are never a condition of selection.]</mark></p></div>
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3"><span>Do you own my recordings?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-3" hidden><p>No. We publish the underlying work. Your masters stay with you or your label.</p></div>
       </div>
       <div class="faq__item">
-        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4"><span>What if I want to handle more myself later?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__a" id="faq-4" hidden><p>You can move to a path with more responsibility at <mark class="ph">[TERMS]</mark>.</p></div>
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4"><span>Can I say no to a placement?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-4" hidden><p>Yes. Nothing is licensed, edited, or adapted without your approval.</p></div>
       </div>
       <div class="faq__item">
-        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5"><span>Can I say no to a placement?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
-        <div class="faq__a" id="faq-5" hidden><p>Yes. Nothing is licensed, edited, or adapted without your approval.</p></div>
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5"><span>Do I pay anything to join? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-5" hidden><p>We never charge to submit or to be considered. If your path includes fees, we list each one, what it covers, and when it’s due, in writing before you sign. <mark class="ph">[FEE POLICY]</mark></p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6"><span>What are the risks of taking on more? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-6" hidden><p>On the Shared and Self-directed paths, you handle more of the marketing, sales, and pitching yourself. You carry more of the cost and the risk in exchange for a larger share. Income isn’t guaranteed on any path. We walk you through the numbers for your own work before you sign.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-7"><span>Can I change paths later?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-7" hidden><p>Yes, at <mark class="ph">[TERMS]</mark>.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-8"><span>What happens when the term ends? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-8" hidden><p>Each agreement states a term and what happens when it ends. At the end of the term, our share reverts to you: <mark class="ph">[REVERSION TERMS]</mark>. Because reversion is set by contract, we put the date, the notice process, and what happens to existing licenses in writing.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-9"><span>How does this work for poetry, books, and podcasts?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-9" hidden><p>Songs have a writer’s share and a publisher’s share. Other formats work differently, so we write terms for each one: <mark class="ph">[FORMAT TERMS]</mark>. We’re opening with songs. If you write poetry or books or make podcasts, tell us and we’ll reach out when those programs open.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-10"><span>When do I see statements and get paid?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-10" hidden><p>You receive statements every <mark class="ph">[PERIOD]</mark>, showing each source of income and each fee. Payment timing: <mark class="ph">[PAYMENT TERMS]</mark>.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-11"><span>Do I need a lawyer? <span class="legal-flag">Needs legal review</span></span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-11" hidden><p>We recommend it. We’ll give you the agreement in plain words and <mark class="ph">[REVIEW PERIOD]</mark> to have it reviewed. We can’t give you legal advice, because we represent Pure Candor, not you.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-12"><span>What happens to my submission?</span><span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__a" id="faq-12" hidden><p>We listen to or read everything and reply within <mark class="ph">[X weeks]</mark>. You keep all rights in what you send. See the submission notice under the form.</p></div>
       </div>
     </div>
   </section>

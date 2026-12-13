@@ -464,3 +464,5 @@ mark.ph {
 .footer__disclaimer { padding-bottom: var(--space-4); font-size: var(--text-xs); line-height: 1.6; color: var(--color-muted); }
 .footer__disclaimer p { max-width: 880px; }
 .footer__contact .ph { font-size: var(--text-xs); }
+.newsletter__side { flex: 1 1 420px; min-width: 0; }
+.newsletter__side .newsletter__form { width: 100%; }

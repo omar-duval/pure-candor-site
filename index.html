@@ -142,15 +142,17 @@
             <p class="card__text">Collections and spoken word, on the page and out loud.</p>
             <button class="linkish" type="button" data-toggle aria-expanded="false" aria-controls="interest-poetry">Interested? Tell us</button>
             <div id="interest-poetry" hidden>
-              <form class="interest" method="post" action="#" data-endpoint="TODO" data-success="interest-poetry-ok">
+              <!-- All three interest forms post to ONE shared list (same endpoint); the hidden "format" value segments it. -->
+              <form class="interest" method="post" action="#" data-endpoint="TODO" data-list="format-interest" data-success="interest-poetry-ok">
                 <input type="hidden" name="format" value="Poetry">
                 <div class="field">
                   <label for="i-poetry">Email</label>
-                  <input class="input" id="i-poetry" name="email" type="email" autocomplete="email" required aria-describedby="i-poetry-err">
+                  <input class="input" id="i-poetry" name="email" type="email" autocomplete="email" required aria-describedby="i-poetry-err i-poetry-note">
                   <span class="field-error" id="i-poetry-err" aria-live="polite"></span>
                 </div>
                 <button class="btn btn--ink btn--sm" type="submit">Send</button>
               </form>
+              <p class="form-note" id="i-poetry-note">We’ll only use your email to tell you when this opens.</p>
               <p class="form-success" id="interest-poetry-ok" role="status" hidden>Thanks. We’ll tell you when this opens.</p>
             </div>
           </div>
@@ -162,15 +164,17 @@
             <p class="card__text">Fiction, essays, memoir, and more, in any genre with a strong voice.</p>
             <button class="linkish" type="button" data-toggle aria-expanded="false" aria-controls="interest-books">Interested? Tell us</button>
             <div id="interest-books" hidden>
-              <form class="interest" method="post" action="#" data-endpoint="TODO" data-success="interest-books-ok">
+              <!-- All three interest forms post to ONE shared list (same endpoint); the hidden "format" value segments it. -->
+              <form class="interest" method="post" action="#" data-endpoint="TODO" data-list="format-interest" data-success="interest-books-ok">
                 <input type="hidden" name="format" value="Books">
                 <div class="field">
                   <label for="i-books">Email</label>
-                  <input class="input" id="i-books" name="email" type="email" autocomplete="email" required aria-describedby="i-books-err">
+                  <input class="input" id="i-books" name="email" type="email" autocomplete="email" required aria-describedby="i-books-err i-books-note">
                   <span class="field-error" id="i-books-err" aria-live="polite"></span>
                 </div>
                 <button class="btn btn--ink btn--sm" type="submit">Send</button>
               </form>
+              <p class="form-note" id="i-books-note">We’ll only use your email to tell you when this opens.</p>
               <p class="form-success" id="interest-books-ok" role="status" hidden>Thanks. We’ll tell you when this opens.</p>
             </div>
           </div>
@@ -182,15 +186,17 @@
             <p class="card__text">Shows built on conversation, curiosity, and perspective.</p>
             <button class="linkish" type="button" data-toggle aria-expanded="false" aria-controls="interest-podcasts">Interested? Tell us</button>
             <div id="interest-podcasts" hidden>
-              <form class="interest" method="post" action="#" data-endpoint="TODO" data-success="interest-podcasts-ok">
+              <!-- All three interest forms post to ONE shared list (same endpoint); the hidden "format" value segments it. -->
+              <form class="interest" method="post" action="#" data-endpoint="TODO" data-list="format-interest" data-success="interest-podcasts-ok">
                 <input type="hidden" name="format" value="Podcasts">
                 <div class="field">
                   <label for="i-podcasts">Email</label>
-                  <input class="input" id="i-podcasts" name="email" type="email" autocomplete="email" required aria-describedby="i-podcasts-err">
+                  <input class="input" id="i-podcasts" name="email" type="email" autocomplete="email" required aria-describedby="i-podcasts-err i-podcasts-note">
                   <span class="field-error" id="i-podcasts-err" aria-live="polite"></span>
                 </div>
                 <button class="btn btn--ink btn--sm" type="submit">Send</button>
               </form>
+              <p class="form-note" id="i-podcasts-note">We’ll only use your email to tell you when this opens.</p>
               <p class="form-success" id="interest-podcasts-ok" role="status" hidden>Thanks. We’ll tell you when this opens.</p>
             </div>
           </div>
@@ -220,15 +226,20 @@
         <h2 class="h3" id="news-title">Meet new voices first.</h2>
         <p>First listens to new releases and new roster additions, plus plain-language notes on how publishing works. About once a month.</p>
       </div>
+      <!-- TODO (email platform): every newsletter email footer needs a physical mailing address
+           ([MAILING ADDRESS]) and a working unsubscribe link before the first send. -->
+      <div class="newsletter__side">
       <form class="newsletter__form" method="post" action="#" data-endpoint="TODO" data-success="news-ok">
         <div class="field">
           <label for="nl-email">Email</label>
-          <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="nl-email-err">
+          <input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="nl-email-err nl-note">
           <span class="field-error" id="nl-email-err" aria-live="polite"></span>
         </div>
         <button class="btn btn--ink" type="submit">Subscribe</button>
       </form>
+      <p class="form-note" id="nl-note">By subscribing, you agree to receive emails from Pure Candor Publishing. Unsubscribe any time.</p>
       <p class="form-success" id="news-ok" role="status" hidden>Thanks. You’re on the list.</p>
+      </div>
     </div>
   </section>
 
