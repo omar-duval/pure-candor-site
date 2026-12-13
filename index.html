@@ -5,12 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pure Candor Publishing</title>
 <meta name="description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators with something to say.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pure Candor Publishing">
+<meta property="og:title" content="Pure Candor Publishing">
+<meta property="og:description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators with something to say.">
+<meta property="og:image" content="[SITE URL]/assets/og-image.jpg">
+<meta property="og:url" content="[SITE URL]/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pure Candor Publishing">
+<meta name="twitter:description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators with something to say.">
+<meta name="twitter:image" content="[SITE URL]/assets/og-image.jpg">
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="show-legal-flags">
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <nav class="nav container" aria-label="Main">
@@ -237,8 +245,11 @@
       <nav class="footer__col" aria-labelledby="f-creators"><h2 id="f-creators">Creators</h2>
         <ul><li><a href="how-we-publish.html">How we publish</a></li><li><a href="how-we-publish.html#submit">Submit your work</a></li></ul></nav>
       <nav class="footer__col" aria-labelledby="f-business"><h2 id="f-business">Business</h2>
-        <ul><li><a href="license.html">License request</a></li><li><a href="royalties.html">Royalty inquiries</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <ul><li><a href="license.html">License request</a></li><li><a href="royalties.html">Royalty inquiries</a></li><li class="footer__contact"><a href="mailto:[CONTACT EMAIL]">Contact</a> <mark class="ph">[CONTACT EMAIL]</mark></li></ul></nav>
     </div>
+  </div>
+  <div class="footer__disclaimer container">
+    <p>Pure Candor Publishing provides publishing, administration, marketing, and education services. Information on this site is general and is not legal, tax, or financial advice. Examples are illustrations, not offers or guarantees of income. Your rights and terms are set only by a written agreement signed by both parties, and we encourage you to have an independent attorney review it before you sign. <span class="legal-flag">Needs legal review</span></p>
   </div>
   <p class="footer__legal container">© 2026 Pure Candor Publishing · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
 </footer>
