@@ -105,7 +105,7 @@
       });
       if (firstInvalid) { firstInvalid.focus(); return; }
 
-      // TODO: replace with a real request once the endpoint exists, e.g.
+      // TODO: send the request once the endpoint exists, e.g.
       // fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
       var success = document.getElementById(form.getAttribute('data-success'));
       if (success) {

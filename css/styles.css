@@ -58,6 +58,7 @@
 }
 
 /* ---------- Base ---------- */
+[hidden] { display: none !important; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 24px; }
 body {
@@ -131,7 +132,7 @@ mark.ph {
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
-  min-height: 48px; padding: 0 26px; border: 1px solid transparent;
+  min-height: 48px; padding: 0 26px; border: 1px solid rgb(0 0 0 / 0);
   font: inherit; font-size: 16px; font-weight: 500; line-height: 1.2;
   text-decoration: none; cursor: pointer; text-align: center;
 }
@@ -139,11 +140,11 @@ mark.ph {
 .btn--primary:hover { background: var(--color-accent-hover); color: var(--color-on-dark); }
 .btn--ink { background: var(--color-ink); color: var(--color-on-dark); }
 .btn--ink:hover { background: #333333; color: var(--color-on-dark); }
-.btn--outline { border-color: var(--color-ink); color: var(--color-ink); background: transparent; }
+.btn--outline { border-color: var(--color-ink); color: var(--color-ink); background: rgb(0 0 0 / 0); }
 .btn--outline:hover { background: var(--color-ink); color: var(--color-on-dark); }
 .btn--light { background: var(--color-on-dark); color: var(--color-ink); }
 .btn--light:hover { background: var(--color-tint); color: var(--color-ink); }
-.btn--outline-light { border-color: var(--color-on-dark); color: var(--color-on-dark); background: transparent; }
+.btn--outline-light { border-color: var(--color-on-dark); color: var(--color-on-dark); background: rgb(0 0 0 / 0); }
 .btn--outline-light:hover { background: var(--color-on-dark); color: var(--color-accent); }
 .btn--sm { min-height: 44px; padding: 0 16px; font-size: 15px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 14px; }
