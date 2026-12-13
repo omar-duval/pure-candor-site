@@ -163,11 +163,15 @@ Also still to set:
 
 ## Pages not built
 
-Linked with relative paths, but the files do not exist yet:
+Links to these pages are hidden until the page exists. Each hidden link carries `hidden data-missing-page="<name>"`; to restore it, build the page, search both HTML files for that value and delete `hidden`.
 
-- `voices.html`
-- `about.html`
-- `license.html`
-- `royalties.html`
-- `privacy.html`
-- `terms.html` (footer link removed until it exists)
+| Page | File | Hidden links |
+|---|---|---|
+| Privacy | `privacy.html` | Footer "Privacy"; "See our Privacy page" in the newsletter consent line and the submission notice (`data-missing-page="privacy"`) |
+| About | `about.html` | Header nav, footer Explore (`data-missing-page="about"`) |
+| Voices | `voices.html` | Header nav, footer Explore (`data-missing-page="voices"`) |
+| License request | `license.html` | Footer Business (`data-missing-page="license"`); the License buttons in Now playing are hidden separately until the writer agreement is signed |
+| Royalty inquiries | `royalties.html` | Footer Business (`data-missing-page="royalties"`) |
+| Terms | `terms.html` | Footer link removed; add it back to the copyright line when the page exists |
+
+Privacy must be built before any form sends data.

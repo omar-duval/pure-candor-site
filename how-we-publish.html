@@ -23,11 +23,12 @@
 <header class="site-header">
   <nav class="nav container" aria-label="Main">
     <a class="logo" href="index.html" aria-label="Pure Candor Publishing, home"><span class="logo__name"><svg class="wave wave--l" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></svg><span>Pure <em>Candor</em></span><svg class="wave wave--r" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><g transform="translate(26 0) scale(-1 1)"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></g></svg></span><span class="logo__pub">PUBLISHING</span></a>
+    <!-- Links to pages that are not built yet carry hidden + data-missing-page. Remove "hidden" once the page exists. -->
     <ul class="nav__links">
       <li><a href="index.html#catalog">Listen</a></li>
-      <li><a href="voices.html">Voices</a></li>
+      <li hidden data-missing-page="voices"><a href="voices.html">Voices</a></li>
       <li><a href="how-we-publish.html" aria-current="page">How we publish</a></li>
-      <li><a href="about.html">About</a></li>
+      <li hidden data-missing-page="about"><a href="about.html">About</a></li>
       <li><a class="btn btn--ink" href="how-we-publish.html#submit">Publish with us</a></li>
     </ul>
   </nav>
@@ -283,7 +284,7 @@
             </div>
             <div class="span-2">
               <button class="btn btn--primary" type="submit" aria-describedby="s-notice">Send my work</button>
-              <p class="form-note" id="s-notice">Sending your work doesn’t create an agreement, and we can’t promise an offer or a placement. You keep all rights in what you send. We use it only to evaluate it, and we don’t upload it to AI tools or use it to train, prompt, or test any AI. We work on many songs and ideas, and some may be similar to yours: <mark class="ph">[SUBMISSION TERMS: attorney to confirm, including how similar works and ideas are handled.]</mark> Please don’t send anything you aren’t free to share. See our <a href="privacy.html">Privacy page</a>. <span class="legal-flag">Needs legal review</span></p>
+              <p class="form-note" id="s-notice">Sending your work doesn’t create an agreement, and we can’t promise an offer or a placement. You keep all rights in what you send. We use it only to evaluate it, and we don’t upload it to AI tools or use it to train, prompt, or test any AI. We work on many songs and ideas, and some may be similar to yours: <mark class="ph">[SUBMISSION TERMS: attorney to confirm, including how similar works and ideas are handled.]</mark> Please don’t send anything you aren’t free to share.<span hidden data-missing-page="privacy"> See our <a href="privacy.html">Privacy page</a>.</span> <span class="legal-flag">Needs legal review</span></p>
             </div>
           </div>
         </form>
@@ -364,18 +365,18 @@
     </div>
     <div class="footer__cols">
       <nav class="footer__col" aria-labelledby="f-explore"><h2 id="f-explore">Explore</h2>
-        <ul><li><a href="index.html#catalog">Listen</a></li><li><a href="voices.html">Voices</a></li><li><a href="about.html">About</a></li></ul></nav>
+        <ul><li><a href="index.html#catalog">Listen</a></li><li hidden data-missing-page="voices"><a href="voices.html">Voices</a></li><li hidden data-missing-page="about"><a href="about.html">About</a></li></ul></nav>
       <nav class="footer__col" aria-labelledby="f-creators"><h2 id="f-creators">Creators</h2>
         <ul><li><a href="how-we-publish.html">How we publish</a></li><li><a href="how-we-publish.html#submit">Submit your work</a></li></ul></nav>
       <nav class="footer__col" aria-labelledby="f-business"><h2 id="f-business">Business</h2>
-        <ul><li><a href="license.html">License request</a></li><li><a href="royalties.html">Royalty inquiries</a></li><li class="footer__contact"><a href="mailto:[CONTACT EMAIL]">Contact</a> <mark class="ph">[CONTACT EMAIL]</mark></li></ul></nav>
+        <ul><li hidden data-missing-page="license"><a href="license.html">License request</a></li><li hidden data-missing-page="royalties"><a href="royalties.html">Royalty inquiries</a></li><li class="footer__contact"><a href="mailto:[CONTACT EMAIL]">Contact</a> <mark class="ph">[CONTACT EMAIL]</mark></li></ul></nav>
     </div>
   </div>
   <div class="footer__disclaimer container">
     <p>Pure Candor Publishing provides publishing, administration, marketing, and education services. Information on this site is general and is not legal, tax, or financial advice. Examples are illustrations, not offers or guarantees of income. Your rights and terms are set only by a written agreement signed by both parties, and we encourage you to have an independent attorney review it before you sign. Pure Candor Publishing is <mark class="ph">[a trade name of]</mark> <mark class="ph">[ENTITY LEGAL NAME]</mark>, an Ohio limited liability company. <span class="legal-flag">Needs legal review</span></p>
   </div>
   <!-- Terms link removed until terms.html exists. -->
-  <p class="footer__legal container">© 2026 <mark class="ph">[ENTITY LEGAL NAME]</mark> · <a href="privacy.html">Privacy</a></p>
+  <p class="footer__legal container">© 2026 <mark class="ph">[ENTITY LEGAL NAME]</mark><span hidden data-missing-page="privacy"> · <a href="privacy.html">Privacy</a></span></p>
 </footer>
 <script src="js/main.js"></script>
 </body>
