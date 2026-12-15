@@ -226,7 +226,15 @@ mark.ph {
   display: flex; flex-wrap: wrap; gap: var(--space-7) var(--space-8); align-items: center;
   padding-block: 56px 64px;
 }
-@media (min-width: 1024px) { .hero { padding-block: 80px 88px; } }
+@media (min-width: 1024px) {
+  /* Desktop: the hero fills the first screen below the header, and its content is centered vertically.
+     The featured cover scales with the screen height so the cover, title and Listen button all fit. */
+  .hero {
+    min-height: calc(100svh - var(--header-h, 82px));
+    padding-block: 40px; align-content: center;
+  }
+  .hero .feature { flex: 0 1 auto; width: clamp(280px, calc(100svh - var(--header-h, 82px) - 330px), 440px); }
+}
 .hero__main { flex: 999 1 520px; min-width: 0; }
 .hero__title {
   font-family: var(--font-display); font-weight: 400;
