@@ -194,8 +194,8 @@ mark.ph {
   position: sticky; top: 0; z-index: 50;
   background: var(--color-paper);
 }
-/* The dividing line shows only once the page has scrolled (main.js adds .is-scrolled). */
-.site-header.is-scrolled { box-shadow: 0 1px 0 var(--color-rule-strong); }
+/* A light rule and soft shadow show only once the page has scrolled (main.js adds .is-scrolled). */
+.site-header.is-scrolled { box-shadow: 0 1px 0 var(--color-rule), 0 4px 14px rgb(17 17 17 / 0.06); }
 .nav {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: var(--space-2) var(--space-4); padding-block: 10px;

@@ -53,7 +53,7 @@ Tagged items:
 
 ## Header
 
-The header is sticky. Its dividing line shows only after the page scrolls (`main.js` adds `.is-scrolled`).
+The header is sticky. Once the page scrolls, a light gray rule and a soft shadow separate it from the content (`main.js` adds `.is-scrolled`). There is no black line.
 
 ## Palette and values
 
