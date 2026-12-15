@@ -1,16 +1,17 @@
 # Pure Candor Publishing website
 
-Two static pages built from the approved design (final S2 sound-quote logo, cobalt palette):
+Two static pages built from the approved design (final S2 sound-quote logo, cobalt palette, Wave 1 layout). Tagline: **Voices that resonate.** (home hero and footer only).
 
 | File | Page or purpose |
 |---|---|
 | `index.html` | Home |
-| `how-we-publish.html` | How we publish |
+| `for-creators.html` | For creators (formerly `how-we-publish.html`) |
 | `css/styles.css` | All styles. Colors, fonts and spacing are CSS custom properties in `:root`. |
-| `js/main.js` | Image fallbacks, toggles, FAQ accordion, conditional form fields, client-side validation |
+| `js/main.js` | Header line on scroll, image fallbacks, FAQ accordion, conditional form fields, client-side validation |
 | `assets/fonts/` | Self-hosted fonts and their licenses |
-| `assets/og-image.jpg` | Social preview image (plain tinted placeholder, 1200 × 630) |
-| `assets/` | Photo slots, empty until final photos are supplied (see below) |
+| `assets/covers/` | Cover art for the featured and selected works (800 × 800) |
+| `assets/og-image.jpg` | Social preview image: Women Like Me cover with the logo (1200 × 630) |
+| `assets/creator-photo.jpg` | Photo band on For creators (stand-in, see below) |
 
 No build step, no framework and no external requests: fonts are served from `assets/fonts/`.
 
@@ -44,11 +45,15 @@ Every "Needs legal review" tag has `class="legal-flag"`. They show only while `<
 <body class="show-legal-flags">
 ```
 
-After attorney sign-off, delete that class from the `<body>` tag in `index.html` and `how-we-publish.html`. All tags disappear; nothing else changes.
+After attorney sign-off, delete that class from the `<body>` tag in `index.html` and `for-creators.html`. All tags disappear; nothing else changes.
 
 Tagged items:
 - Footer disclaimer (both pages)
-- How we publish: the hero paragraph; the three-path comparison heading; "What our share pays for"; the paths footnote; the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1, 2, 3, 4, 5, 6, 8, 10, and 12
+- For creators: the three-path heading; the paragraph under it (fee sentence); "What our share pays for"; the paths footnote; the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1, 2, 3, 4, 5, 6, 8, 10, and 12
+
+## Header
+
+The header is sticky. Its dividing line shows only after the page scrolls (`main.js` adds `.is-scrolled`).
 
 ## Palette and values
 
@@ -61,7 +66,7 @@ From the approved design:
 | `--color-ink` | `#111111` | Text, rules, dark band, dark buttons |
 | `--color-paper` | `#FFFFFF` | Page background |
 | `--color-accent` | `#2B37C9` | Cobalt: primary buttons, creators band, sound waves, live tags |
-| `--color-tint` | `#EEF0FC` | "What we do / What you keep" band, photo fallback, social image |
+| `--color-tint` | `#EEF0FC` | Tint bands (What's next, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
 | `--color-text-2` | `#3A3A3A` | Secondary text |
 | `--color-muted` | `#595959` | Labels, captions, eyebrows, small print |
 | `--color-placeholder` | `#767676` | Input placeholder text |
@@ -76,13 +81,13 @@ Set during the build (not in the design):
 |---|---|---|
 | `--color-accent-hover` | `#2330A8` | Cobalt button hover |
 | `.btn--ink:hover` | `#333333` | Black button hover |
-| `.card--live:hover` | `#222222` | Songs card hover |
+| `.on-dark .evidence a:hover` | `#222222` | Evidence card hover on the black band |
 | `--color-ph-bg` | `#FFF3A8` | Temporary placeholder highlight |
 | `--color-flag` | `#8A4B00` | "Needs legal review" tag on light backgrounds |
 | `--color-flag-on-dark` | `#F2B36B` | Same tag on the black band |
 | `.field-error` | `#B3261E` / `#FFB4AB` on black | Form error text |
 | `--gutter` | 20px phones, 32px from 640px | Side margins |
-| `--section-y` | 64px phones, 88px from 640px, 104px from 1024px | Space between sections |
+| `--section-y` | 64px phones, 88px from 640px | Space between sections |
 | `--logo-size` | 26px phones, 30px from 640px (footer 36 / 40px) | Logo name size |
 | `.h2` | 40px phones, 56px from 640px | Section headings |
 
@@ -100,16 +105,22 @@ Self-hosted from `assets/fonts/`, all under the **SIL Open Font License 1.1** (f
 
 Latin character set only. `font-display: swap` is set, and the display font is preloaded on both pages.
 
-## Photos to supply
+## Photos and cover art
 
-Each photo is one `<img>` tag. Drop a file with the same name into `assets/` (or change the `src`), then update its `alt` text to describe the new photo. Until a file exists, a plain tinted block shows in its place.
+Each image is one `<img>` tag. Replace the file (or change the `src`), then update its `alt` text to describe the new image. If a file is missing, a plain block shows in its place.
 
-| File | Page | Shape | Current alt text |
+| File | Page | Shape | Alt text |
 |---|---|---|---|
-| `assets/hero-mood.jpg` | Home, Now playing | Square, 640 px or larger | Mood photo for the Pure Candor catalog |
-| `assets/creator-photo.jpg` | How we publish, photo band | Wide (21:8 on desktop, 4:3 on phones), 1600 px wide or larger | A creator at work |
-| `assets/submit-photo.jpg` | How we publish, submission form | 4:3, 800 px wide or larger | A creator recording at home |
-| `assets/og-image.jpg` | Social previews | 1200 × 630 | (currently a plain tint) |
+| `assets/covers/women-like-me.jpg` | Home, featured work (PC-001) | Square, 800 px | Cover art for Women Like Me |
+| `assets/covers/remind-me.jpg` | Home, Selected works (PC-002) | Square, 800 px | Cover art for Remind Me! |
+| `assets/covers/broken-cycles.jpg` | Home, Selected works (PC-003) | Square, 800 px | Cover art for Broken Cycles |
+| `assets/covers/our-biggest-mistake.jpg` | Home, Selected works (PC-004) | Square, 800 px | Cover art for Our Biggest Mistake |
+| `assets/creator-photo.jpg` | For creators, full-width photo band | Wide (21:7 on desktop, 4:3 on phones), 1600 px wide or larger | Hands writing lyrics in a notebook beside a pair of headphones |
+| `assets/og-image.jpg` | Social previews | 1200 × 630 | (Women Like Me cover, logo, "Featured work") |
+
+`creator-photo.jpg` is the stand-in session photo from the design (1168 px wide, so slightly soft at full width). Replace it with a final photo at 1600 px or wider.
+
+Covers show in full color. Only released songs appear on the site; pre-releases and pitch-only songs stay off it. Tears of Fear joins once its copyright is registered.
 
 ## Placeholders
 
@@ -117,7 +128,8 @@ Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HT
 
 | Placeholder | Where |
 |---|---|
-| `[ADMIN FEE BY PATH]` | How we publish: hero paragraph; paths table and cards, "Pure Candor earns" (Guided, Shared) |
+| `[ONE-SENTENCE OFFER]` | For creators: hero |
+| `[ADMIN FEE BY PATH]` | For creators: paragraph under "Take on more, keep more."; paths table and cards, "Pure Candor earns" (Guided, Shared) |
 | `[ADMIN-ONLY FEE]` | Paths table and cards, "Pure Candor earns" (Self-directed) |
 | `[INCOME BASE]` | Paths table and cards: "Your share of [INCOME BASE]" and every "Pure Candor earns" cell |
 | `[X%]` (three) | Paths table and cards, "Your share" |
@@ -142,11 +154,12 @@ Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HT
 | `[OTHER EXCLUSIONS]` | Fit section, "Not a fit right now" |
 | `[SUBMISSION TERMS: …]` | Submission notice under "Send my work" |
 | `[CONFIRM]` | Helper text under "What are you submitting?" |
-| `[CREDIT FORMAT]` (three) | Home, Now playing credits, e.g. "Lyrics: Channel'n · Music made with AI tools" for AI-assisted releases |
-| `[PUBLISHER OF RECORD]` (three) | Home, Now playing credits. Show "Pure Candor" only after the writer agreement is signed and the work is registered with Pure Candor as publisher |
-| `[MASTER OWNER CONTACT]` | Home, line under Now playing |
-| `[STREAMING LINK]` (three) | Home, Now playing: one per release (Listen buttons go nowhere until set) |
-| `[SONG TITLE]` (two) | Home, Now playing: unreleased rows |
+| `[CREDIT FORMAT]` (four) | Home, featured work and Selected works credits, e.g. "Lyrics: Channel'n · Music made with AI tools" for AI-assisted releases |
+| `[PUBLISHER OF RECORD]` (four) | Home, featured work and Selected works credits. Show "Pure Candor" only after the writer agreement is signed and the work is registered with Pure Candor as publisher |
+| `[WHY WE PUBLISHED IT]` | Home, featured work: one line on the song |
+| `[MASTER OWNER CONTACT]` | Home, line under Selected works |
+| `[STREAMING LINK]` (four) | Home: one per work. Listen links go out to a streaming service and do nothing until set |
+| `[CATALOG LINK]` | Home, "Request the full catalog" for licensing and A&R: a private catalog (for example DISCO) or a request form |
 | `[NEWSLETTER NAME]` | Home: newsletter label and newsletter consent line |
 | `[a trade name of]`, `[ENTITY LEGAL NAME]` | Footer disclaimer, both pages |
 | `[ENTITY LEGAL NAME]` | Footer copyright line, both pages |
@@ -157,9 +170,10 @@ Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HT
 Not on these pages (for the privacy page and the agreement): `[VENDOR LIST]`, `[RETENTION PERIOD]`, `[SERVICE PERIOD]`, `[PITCH REPORT TERMS]`.
 
 Also still to set:
-- The **License** buttons in Now playing are hidden (`hidden` attribute) until the writer agreement is signed. Remove `hidden` on each to show them.
+- The **License** links in Selected works are hidden (`hidden` attribute) until the writer agreement is signed. Remove `hidden` on each to show them.
+- **Listen** links and **Request the full catalog** point to `#` and carry `aria-disabled="true"`. Set each `href` and remove `aria-disabled` once the link exists. Nothing plays on this site.
 - "Coming soon" cards under **Numbers you can check** point to `#` and carry `aria-disabled="true"`. Replace each `href`, remove `aria-disabled` and the "Coming soon" tag.
-- Every form has `data-endpoint="TODO"`. The three interest forms (Poetry, Books, Podcasts) share one list, `data-list="format-interest"`, segmented by their hidden `format` value. That list must never be merged into the newsletter list or used for anything else. See the TODO at the top of `js/main.js` for what the backend must do.
+- Every form has `data-endpoint="TODO"`. The "What's next" form on the home page posts to one list, `data-list="format-interest"`, segmented by its `format` choice (Poetry, Books, Podcasts). That list must never be merged into the newsletter list or used for anything else. See the TODO at the top of `js/main.js` for what the backend must do.
 
 ## Pages not built
 
@@ -170,7 +184,7 @@ Links to these pages are hidden until the page exists. Each hidden link carries 
 | Privacy | `privacy.html` | Footer "Privacy"; "See our Privacy page" in the newsletter consent line and the submission notice (`data-missing-page="privacy"`) |
 | About | `about.html` | Header nav, footer Explore (`data-missing-page="about"`) |
 | Voices | `voices.html` | Header nav, footer Explore (`data-missing-page="voices"`) |
-| License request | `license.html` | Footer Business (`data-missing-page="license"`); the License buttons in Now playing are hidden separately until the writer agreement is signed |
+| License request | `license.html` | Footer Business (`data-missing-page="license"`); the License links in Selected works are hidden separately until the writer agreement is signed |
 | Royalty inquiries | `royalties.html` | Footer Business (`data-missing-page="royalties"`) |
 | Terms | `terms.html` | Footer link removed; add it back to the copyright line when the page exists |
 

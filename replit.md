@@ -4,7 +4,7 @@ This is a static HTML, CSS, and JavaScript website. It has no build step or pack
 
 ## Run
 
-Use the **Start application** workflow to serve the project on port 5000. The preview opens `index.html`; `how-we-publish.html` is also available at `/how-we-publish.html`.
+Use the **Start application** workflow to serve the project on port 5000. The preview opens `index.html`; `for-creators.html` is also available at `/for-creators.html`.
 
 The equivalent command is:
 
