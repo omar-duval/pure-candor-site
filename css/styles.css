@@ -440,15 +440,24 @@ html.menu-open { overflow: hidden; }
 @media (min-width: 1024px) { .paths-table-wrap { display: block; } }
 .paths-table { width: 100%; border-collapse: collapse; font-size: var(--text-small); }
 .paths-table caption { text-align: left; }
-.paths-table th, .paths-table td { text-align: left; vertical-align: top; padding: 16px 18px 16px 0; border-bottom: 1px solid var(--color-rule); }
-.paths-table thead th { border-bottom: 1px solid var(--color-rule-strong); font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1; padding-bottom: 18px; }
-.paths-table tbody th { font-weight: 600; width: 18%; }
-.paths-table td { color: var(--color-text-2); width: 27.33%; }
+.paths-table th, .paths-table td { text-align: left; vertical-align: top; padding: 16px 20px; border-bottom: 1px solid var(--color-rule); }
+/* Color: cobalt header row, tint label column, the share row set larger */
+.paths-table thead > tr > * { background: var(--color-accent); color: var(--color-on-dark); border-bottom: 0; }
+.paths-table thead th { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1; padding-block: 22px 20px; }
+.paths-table tbody th { font-weight: 600; width: 18%; background: var(--color-tint); color: var(--color-ink); border-bottom-color: var(--color-paper); }
+.paths-table thead td { width: 18%; }
+.paths-table tbody td { color: var(--color-text-2); width: 27.33%; }
+.paths-table td + td { border-left: 1px solid var(--color-rule); }
+.paths-table .paths-table__share td { font-size: 20px; font-weight: 500; color: var(--color-ink); }
+.paths-table tbody tr:last-child > * { border-bottom: 2px solid var(--color-accent); }
 .path-cards { margin-top: var(--space-6); display: grid; gap: var(--space-5); }
 @media (min-width: 1024px) { .path-cards { display: none; } }
-.path-card { border: 1px solid var(--color-rule-strong); padding: var(--space-5); }
-.path-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1; }
-.path-card dl { margin: var(--space-4) 0 0; }
+.path-card { background: var(--color-tint); }
+.path-card h3 {
+  font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1;
+  background: var(--color-accent); color: var(--color-on-dark); padding: 20px var(--space-5) 18px;
+}
+.path-card dl { margin: 0; padding: 4px var(--space-5) var(--space-5); }
 .path-card dt { font-size: 14px; font-weight: 600; margin-top: var(--space-3); }
 .path-card dd { margin: 2px 0 0; font-size: var(--text-small); color: var(--color-text-2); }
 .footnote { margin-top: var(--space-5); font-size: 14px; color: var(--color-muted); }
