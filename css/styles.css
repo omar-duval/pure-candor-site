@@ -229,7 +229,6 @@ mark.ph {
 @media (min-width: 1024px) { .hero { padding-block: 80px 88px; } }
 .hero__main { flex: 999 1 520px; min-width: 0; }
 .hero__title {
-  margin-top: var(--space-5);
   font-family: var(--font-display); font-weight: 400;
   font-size: clamp(56px, 9vw, 128px); line-height: 0.92; letter-spacing: -0.025em;
 }
