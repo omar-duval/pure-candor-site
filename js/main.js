@@ -2,8 +2,8 @@
  *
  * TODO (backend): every form posts nowhere yet (data-endpoint="TODO"). The backend must:
  *   1. Newsletter: store the email, send a confirmation email (double opt-in), honour unsubscribe.
- *   2. Interest forms: store the email with its "format" value (Poetry, Books or Podcasts) and
- *      email that list when the format opens.
+ *   2. Interest form (home, "What's next"): store the email with its "format" value (Poetry,
+ *      Books or Podcasts) and email that list when the format opens.
  *      RULE: the format-interest list is never merged into the newsletter list or used for
  *      anything else. The site promises "We'll only use your email to tell you when this opens."
  *   3. Submission form: validate every field again on the server, store the submission,
@@ -23,6 +23,13 @@
   window.addEventListener('resize', setHeaderHeight);
   if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setHeaderHeight); }
 
+  /* Header dividing line: shown only once the page has scrolled */
+  function markScrolled() {
+    if (header) { header.classList.toggle('is-scrolled', window.scrollY > 0); }
+  }
+  markScrolled();
+  window.addEventListener('scroll', markScrolled, { passive: true });
+
   /* ---------- Image slots: show the CSS fallback block if a photo is missing ---------- */
   document.querySelectorAll('.photo-slot img').forEach(function (img) {
     var slot = img.closest('.photo-slot');
@@ -34,21 +41,6 @@
   /* ---------- "Coming soon" links do nothing yet ---------- */
   document.querySelectorAll('a[aria-disabled="true"]').forEach(function (a) {
     a.addEventListener('click', function (e) { e.preventDefault(); });
-  });
-
-  /* ---------- Show / hide toggles (interest forms) ---------- */
-  document.querySelectorAll('[data-toggle]').forEach(function (btn) {
-    var panel = document.getElementById(btn.getAttribute('aria-controls'));
-    if (!panel) { return; }
-    btn.addEventListener('click', function () {
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', String(!open));
-      panel.hidden = open;
-      if (!open) {
-        var first = panel.querySelector('input:not([type="hidden"])');
-        if (first) { first.focus(); }
-      }
-    });
   });
 
   /* ---------- FAQ accordion ---------- */
