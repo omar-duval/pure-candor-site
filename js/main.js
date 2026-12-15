@@ -23,6 +23,33 @@
   window.addEventListener('resize', setHeaderHeight);
   if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setHeaderHeight); }
 
+  /* ---------- Phone menu: right-side panel (below 768px) ---------- */
+  var menuToggle = document.querySelector('.nav__toggle');
+  var menu = document.getElementById('menu');
+  if (menuToggle && menu && typeof menu.showModal === 'function') {
+    var closeMenu = function () { if (menu.open) { menu.close(); } };
+    menuToggle.addEventListener('click', function () {
+      menu.showModal();
+      menuToggle.setAttribute('aria-expanded', 'true');
+      document.documentElement.classList.add('menu-open');
+    });
+    menu.addEventListener('close', function () {
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.documentElement.classList.remove('menu-open');
+      menuToggle.focus({ preventScroll: true });
+    });
+    menu.querySelector('.drawer__close').addEventListener('click', closeMenu);
+    /* A tap on the dimmed area (outside the panel) closes it */
+    menu.addEventListener('click', function (e) {
+      if (e.target === menu && e.clientX < menu.getBoundingClientRect().left) { closeMenu(); }
+    });
+    Array.prototype.forEach.call(menu.querySelectorAll('a'), function (a) { a.addEventListener('click', closeMenu); });
+    /* Close it if the screen widens past the phone layout */
+    var wide = window.matchMedia('(min-width: 768px)');
+    var onWide = function (m) { if (m.matches) { closeMenu(); } };
+    if (wide.addEventListener) { wide.addEventListener('change', onWide); } else if (wide.addListener) { wide.addListener(onWide); }
+  }
+
   /* Header dividing line: shown only once the page has scrolled */
   function markScrolled() {
     if (header) { header.classList.toggle('is-scrolled', window.scrollY > 0); }

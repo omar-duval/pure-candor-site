@@ -16,6 +16,7 @@
 <meta name="twitter:description" content="We publish a small, selected list of songwriters, poets, authors, and podcasters. You keep ownership of your copyright.">
 <meta name="twitter:image" content="[SITE URL]/assets/og-image.jpg">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>if (window.HTMLDialogElement) { document.documentElement.classList.add("has-menu"); }</script>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="show-legal-flags">
@@ -30,8 +31,33 @@
       <li hidden data-missing-page="about"><a href="about.html">About</a></li>
       <li><a class="btn btn--ink" href="for-creators.html" aria-current="page">For creators</a></li>
     </ul>
+    <!-- Phones (below 768px): the links above are hidden and this button opens the side menu (#menu). -->
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="visually-hidden">Menu</span>
+    </button>
   </nav>
 </header>
+
+<!-- Phone menu: a panel that slides in from the right. Opened by .nav__toggle; closes with the X, Esc, a tap outside, or any link. -->
+<dialog class="drawer" id="menu" aria-label="Menu">
+  <div class="drawer__top">
+    <button class="drawer__close" type="button">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="visually-hidden">Close menu</span>
+    </button>
+  </div>
+  <nav aria-label="Main">
+    <ul class="drawer__links">
+      <li><a href="index.html#catalog">Works</a></li>
+      <li hidden data-missing-page="voices"><a href="voices.html">Voices</a></li>
+      <li hidden data-missing-page="about"><a href="about.html">About</a></li>
+      <li><a href="for-creators.html" aria-current="page">For creators</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn--primary drawer__cta" href="for-creators.html#submit">Submit your work</a>
+  <p class="drawer__tag">Voices that resonate.</p>
+</dialog>
 <main id="main">
 
   <!-- 1. Hero -->

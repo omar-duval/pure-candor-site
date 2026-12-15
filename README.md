@@ -55,6 +55,8 @@ Tagged items:
 
 The header is sticky. Once the page scrolls, a light gray rule and a soft shadow separate it from the content (`main.js` adds `.is-scrolled`). There is no black line.
 
+On phones (below 768px), the header links collapse into a menu button that opens a panel from the right (`<dialog id="menu">`, built in `partials`/each page's header). It closes with the X, Esc, a tap outside the panel, or any link in it. If a page link is added to the header, add it to the panel's list too. Browsers without `<dialog>` support keep the inline links instead (the `has-menu` class in `<head>` switches this).
+
 ## Palette and values
 
 All colors live in `:root` in `css/styles.css`. To move the palette further from Channel'n's site, change the values there; nothing else needs editing.
