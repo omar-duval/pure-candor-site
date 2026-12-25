@@ -68,7 +68,8 @@ From the approved design:
 | `--color-ink` | `#111111` | Text, rules, dark band, dark buttons |
 | `--color-paper` | `#FFFFFF` | Page background |
 | `--color-accent` | `#2B37C9` | Cobalt: primary buttons, creators band, sound waves, live tags |
-| `--color-tint` | `#EEF0FC` | Tint bands (What's next, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
+| `--color-tint` | `#EEF0FC` | Tint bands (Selected works, Newsletter, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
+| `--color-tint-deep` | `#E4E8FA` | Featured-work panel in the home hero only |
 | `--color-text-2` | `#3A3A3A` | Secondary text |
 | `--color-muted` | `#595959` | Labels, captions, eyebrows, small print |
 | `--color-placeholder` | `#767676` | Input placeholder text |

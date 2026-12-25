@@ -23,6 +23,7 @@
   --color-accent: #2B37C9;          /* cobalt */
   --color-accent-hover: #2330A8;    /* estimated: not in the design */
   --color-tint: #EEF0FC;            /* cobalt tint band */
+  --color-tint-deep: #E4E8FA;       /* featured-work panel in the home hero only */
   --color-text-2: #3A3A3A;
   --color-muted: #595959;
   --color-placeholder: #767676;
@@ -273,34 +274,47 @@ html.menu-open { overflow: hidden; }
   gap: var(--space-4); border-bottom: 1px solid var(--color-rule-strong); padding-bottom: 18px;
 }
 
-/* ---------- Home: hero ---------- */
-.hero {
-  display: flex; flex-wrap: wrap; gap: var(--space-7) var(--space-8); align-items: center;
-  padding-block: 56px 64px;
-}
-@media (min-width: 1024px) {
-  /* Desktop: the hero fills the first screen below the header, and its content is centered vertically.
-     The featured cover scales with the screen height so the cover, title and Listen button all fit. */
-  .hero {
-    min-height: calc(100svh - var(--header-h, 82px));
-    padding-block: 40px; align-content: center;
-  }
-  .hero .feature { flex: 0 1 auto; width: clamp(280px, calc(100svh - var(--header-h, 82px) - 330px), 440px); }
-}
-.hero__main { flex: 999 1 520px; min-width: 0; }
+/* ---------- Home: hero ----------
+   Full-width split: tagline on white (60%), featured work on a solid tint panel (40%). Stacks below 900px. */
+.hero__main { padding: 56px var(--gutter) 64px; }
 .hero__title {
   font-family: var(--font-display); font-weight: 400;
-  font-size: clamp(56px, 9vw, 128px); line-height: 0.92; letter-spacing: -0.025em;
+  font-size: clamp(56px, 10.8vw, 156px); line-height: 0.92; letter-spacing: -0.025em;
 }
 .hero__lede { margin-top: var(--space-6); max-width: 560px; }
 .hero .btn-row { margin-top: 36px; }
+@media (min-width: 900px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .hero__main {
+    display: flex; flex-direction: column; justify-content: center;
+    padding-block: 40px;
+    /* Lines the text up with .container. 100% is this column (60% of the page), so 100% / 0.6 is the page width. */
+    padding-left: max(var(--gutter), calc((100% / 0.6 - var(--container)) / 2 + var(--gutter)));
+  }
+}
+@media (min-width: 1024px) {
+  /* The hero fills the first screen below the header. */
+  .hero { min-height: calc(100svh - var(--header-h, 82px)); }
+}
 
 /* Featured work */
-.feature { flex: 0 1 440px; min-width: 0; }
-.feature__label { margin-top: 18px; font-size: 14px; font-weight: 500; color: var(--color-accent); }
-.feature__title { margin: 6px 0; font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; }
-.feature__why { margin-top: var(--space-2); font-size: 16px; color: var(--color-text-2); }
-.feature__actions { margin-top: var(--space-3); }
+.feature {
+  background: var(--color-tint-deep); padding: 40px var(--gutter);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+.feature__inner { width: 100%; max-width: 600px; }
+@media (min-width: 1024px) {
+  /* The cover scales with the screen height so the cover, title and Listen button all fit. */
+  .feature__inner { max-width: clamp(300px, calc(100svh - var(--header-h, 82px) - 256px), 600px); }
+}
+.feature__head {
+  margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+  gap: var(--space-3) var(--space-4);
+}
+.feature__label { font-size: 14px; font-weight: 500; color: var(--color-accent); }
+.feature__title { margin-top: var(--space-1); font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; }
+.feature__why { margin-top: var(--space-3); font-size: 16px; color: var(--color-text-2); }
+.feature__credit { margin-top: var(--space-2); }
 
 /* Cover art with its catalog number */
 .cover { position: relative; aspect-ratio: 1 / 1; background: var(--color-tint); overflow: hidden; }
@@ -313,8 +327,7 @@ html.menu-open { overflow: hidden; }
 /* Listen: a link out to a streaming service */
 .listen { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); font-weight: 500; }
 .listen__arrow { margin-left: 4px; }
-.work__actions .ph, .feature__actions .ph { font-size: var(--text-xs); }
-.feature__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.work__actions .ph { font-size: var(--text-xs); }
 
 /* ---------- Home: belief band ---------- */
 .beliefs { display: flex; flex-wrap: wrap; gap: var(--space-8); }

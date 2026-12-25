@@ -61,7 +61,7 @@
 <main id="main">
 
   <!-- 1. Hero: the tagline, plus the featured work -->
-  <section class="hero container" aria-labelledby="hero-title">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="hero__main">
       <h1 class="hero__title" id="hero-title">Voices that <span class="nowrap"><svg class="wave wave--l" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></svg><em>resonate.</em><svg class="wave wave--r" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><g transform="translate(26 0) scale(-1 1)"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></g></svg></span></h1>
       <p class="hero__lede lede">Pure Candor publishes songs, poetry, books, and podcasts from creators who say what they mean. We begin with music and grow from there.</p>
@@ -71,12 +71,18 @@
       </div>
     </div>
     <article class="feature" aria-labelledby="feature-title">
-      <div class="cover"><img src="assets/covers/women-like-me.jpg" alt="Cover art for Women Like Me" width="800" height="800"><span class="cover__num">PC-001</span></div>
-      <p class="feature__label">Featured work</p>
-      <h2 class="feature__title" id="feature-title">Women Like Me</h2>
-      <p class="mono"><mark class="ph">[CREDIT FORMAT]</mark> · pub. <mark class="ph">[PUBLISHER OF RECORD]</mark></p>
-      <p class="feature__why"><mark class="ph">[WHY WE PUBLISHED IT: one line on the song]</mark></p>
-      <p class="feature__actions"><a class="btn btn--ink btn--sm" href="#" aria-disabled="true">Listen<span class="visually-hidden"> to Women Like Me (opens a streaming service)</span><span class="listen__arrow" aria-hidden="true">↗</span></a> <mark class="ph">[STREAMING LINK]</mark></p>
+      <div class="feature__inner">
+        <div class="cover"><img src="assets/covers/women-like-me.jpg" alt="Cover art for Women Like Me" width="800" height="800"><span class="cover__num">PC-001</span></div>
+        <div class="feature__head">
+          <div>
+            <p class="feature__label">Featured work</p>
+            <h2 class="feature__title" id="feature-title">Women Like Me</h2>
+          </div>
+          <a class="btn btn--ink btn--sm" href="#" aria-disabled="true">Listen<span class="visually-hidden"> to Women Like Me (opens a streaming service)</span><span class="listen__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="feature__why"><mark class="ph">[WHY WE PUBLISHED IT: one line on the song]</mark></p>
+        <p class="feature__credit mono"><mark class="ph">[CREDIT FORMAT]</mark> · pub. <mark class="ph">[PUBLISHER OF RECORD]</mark> <mark class="ph">[STREAMING LINK]</mark></p>
+      </div>
     </article>
   </section>
 
@@ -96,7 +102,8 @@
   </section>
 
   <!-- 3. Selected works: released songs only. Nothing plays on this site; Listen links go out to streaming services. -->
-  <section class="section container" id="catalog" aria-labelledby="catalog-title">
+  <section class="band--tint" id="catalog" aria-labelledby="catalog-title">
+    <div class="section container">
     <div class="section-head">
       <h2 class="h2" id="catalog-title">Selected works</h2>
       <!-- For licensing and A&R: a gated catalog (for example a private DISCO catalog) or a request form. -->
@@ -130,10 +137,11 @@
     </ul>
     <p class="catalog__note">Licenses cover the song (the composition). For the recording, contact <mark class="ph">[MASTER OWNER CONTACT]</mark>.</p>
     <p class="catalog__more">More voices are on the way.</p>
+    </div>
   </section>
 
   <!-- 4. What's next: one interest form for the formats that are not open yet -->
-  <section class="band--tint" aria-labelledby="next-title">
+  <section aria-labelledby="next-title">
     <div class="next container">
       <div class="next__copy">
         <h2 class="h3" id="next-title">What’s next</h2>
@@ -175,7 +183,8 @@
   </section>
 
   <!-- 6. Newsletter -->
-  <section class="section container" aria-labelledby="news-title">
+  <section class="band--tint" aria-labelledby="news-title">
+    <div class="section container">
     <div class="newsletter">
       <div class="newsletter__copy">
         <p class="eyebrow"><mark class="ph">[NEWSLETTER NAME]</mark></p>
@@ -196,6 +205,7 @@
       <p class="form-note" id="nl-note">By subscribing, you agree to receive <mark class="ph">[NEWSLETTER NAME]</mark> and occasional news from Pure Candor Publishing. Unsubscribe any time.<span hidden data-missing-page="privacy"> See our <a href="privacy.html">Privacy page</a>.</span></p>
       <p class="form-success" id="news-ok" role="status" hidden>Thanks. You’re on the list.</p>
       </div>
+    </div>
     </div>
   </section>
 
