@@ -28,6 +28,7 @@
   --color-muted: #595959;
   --color-placeholder: #767676;
   --color-rule: #E2E2E2;
+  --color-rule-on-tint: #C8CDE6;    /* light dividing lines on tint bands */
   --color-rule-strong: #111111;
   --color-on-dark: #FFFFFF;
   --color-on-dark-2: #D4D4D4;
@@ -411,7 +412,7 @@ html.menu-open { overflow: hidden; }
 .form-success[hidden] { display: none; }
 
 /* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--color-rule-strong); }
+/* No top line: the last section on each page is a tint band, so the change to white marks the footer. */
 .footer { display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; padding-block: var(--space-7); }
 .footer__brand { flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .footer__tag { color: var(--color-muted); font-size: var(--text-small); }
@@ -531,7 +532,7 @@ html.menu-open { overflow: hidden; }
 
 /* ---------- FAQ ---------- */
 .faq { margin-top: var(--space-6); border-top: 1px solid var(--color-rule-strong); }
-.faq__item { border-bottom: 1px solid var(--color-rule); }
+.faq__item { border-bottom: 1px solid var(--color-rule-on-tint); }
 .faq__q {
   width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);
   background: none; border: 0; padding: 20px 0; min-height: 44px;

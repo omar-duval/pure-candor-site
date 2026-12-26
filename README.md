@@ -68,12 +68,13 @@ From the approved design:
 | `--color-ink` | `#111111` | Text, rules, dark band, dark buttons |
 | `--color-paper` | `#FFFFFF` | Page background |
 | `--color-accent` | `#2B37C9` | Cobalt: primary buttons, creators band, sound waves, live tags |
-| `--color-tint` | `#EEF0FC` | Tint bands (Selected works, Newsletter, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
+| `--color-tint` | `#EEF0FC` | Tint bands (Selected works, Newsletter, Straight answers, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
 | `--color-tint-deep` | `#E4E8FA` | Featured-work panel in the home hero only |
 | `--color-text-2` | `#3A3A3A` | Secondary text |
 | `--color-muted` | `#595959` | Labels, captions, eyebrows, small print |
 | `--color-placeholder` | `#767676` | Input placeholder text |
 | `--color-rule` | `#E2E2E2` | Light dividing lines |
+| `--color-rule-on-tint` | `#C8CDE6` | Light dividing lines on tint bands (Straight answers) |
 | `--color-on-dark-2` | `#D4D4D4` | Body text on the black band |
 | `--color-on-dark-muted` | `#B5B5B5` | Labels and small print on the black band |
 | `--color-accent-on-dark` | `#8C95FF` | Sound waves on the black band |
