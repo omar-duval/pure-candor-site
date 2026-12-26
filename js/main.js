@@ -2,10 +2,11 @@
  *
  * TODO (backend): every form posts nowhere yet (data-endpoint="TODO"). The backend must:
  *   1. Newsletter: store the email, send a confirmation email (double opt-in), honour unsubscribe.
- *   2. Interest form (home, "What's next"): store the email with its "format" value (Poetry,
- *      Books or Podcasts) and email that list when the format opens.
+ *   2. Interest form (home, "What do you want from us after songs?"): store the email, its "format" value
+ *      (Poetry, Books or Podcasts) and the date, so responses can be counted by format.
+ *      Email that list only if the format opens.
  *      RULE: the format-interest list is never merged into the newsletter list or used for
- *      anything else. The site promises "We'll only use your email to tell you when this opens."
+ *      anything else. The site promises "We'll only use your email to tell you if this opens."
  *   3. Submission form: validate every field again on the server, store the submission,
  *      send an acknowledgement email, and notify the Pure Candor team.
  *   4. All forms: spam protection (honeypot or rate limiting), HTTPS only, and a privacy
@@ -95,7 +96,6 @@
     select.addEventListener('change', update);
     update();
   }
-  bindConditional('s-format', 's-pro-field', 'Songs');
   bindConditional('s-deal', 's-deal-details-field', 'Yes');
 
   /* AI question: show "Which parts, and which tools?" only when Yes is chosen */
