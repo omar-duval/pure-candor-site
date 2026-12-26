@@ -49,7 +49,7 @@ After attorney sign-off, delete that class from the `<body>` tag in `index.html`
 
 Tagged items:
 - Footer disclaimer (both pages)
-- For creators: the "One deal, in plain numbers." heading (it covers the table, the terms under it and the footnote); the What we do pitching item; the "What you keep" heading and every item in it; the age and rights checkbox; the submission notice; FAQ 1 through 9, and 11
+- For creators: the "One deal, in plain numbers." heading (it covers the table, the terms under it and the footnote); the What we do pitching item; the "What you keep" heading and every item in it; the age and rights checkbox; the submission notice; FAQ 1 through 9, 11, and 12
 
 ## Header
 
@@ -143,7 +143,7 @@ Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HT
 | `[PAYMENT TERMS]` | FAQ 10 |
 | `[AI POLICY]` | FAQ 9 (AI) |
 | `[REVIEW PERIOD]` | FAQ 11 |
-| `[X weeks]` | Step 1; "We listen" step; submission thank-you message; FAQ 12 (all "We aim to reply within") |
+| `[X weeks]` | Step 1; "We listen" step; submission thank-you message; FAQ 13 (all "We aim to reply within") |
 | `[OTHER EXCLUSIONS]` | Fit section, "Not a fit right now" |
 | `[SUBMISSION TERMS: …]` | Submission notice under "Send my work" |
 | `[CREDIT FORMAT]` (four) | Home, featured work and Selected works credits, e.g. "Lyrics: Channel'n · Music made with AI tools" for AI-assisted releases |
