@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pure Candor Publishing</title>
-<meta name="description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators who say what they mean.">
+<meta name="description" content="Pure Candor publishes creators who say what they mean. We’re starting with songs.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pure Candor Publishing">
 <meta property="og:title" content="Pure Candor Publishing">
-<meta property="og:description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators who say what they mean.">
+<meta property="og:description" content="Pure Candor publishes creators who say what they mean. We’re starting with songs.">
 <meta property="og:image" content="[SITE URL]/assets/og-image.jpg">
 <meta property="og:url" content="[SITE URL]/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pure Candor Publishing">
-<meta name="twitter:description" content="Pure Candor publishes songs, poetry, books, and podcasts from creators who say what they mean.">
+<meta name="twitter:description" content="Pure Candor publishes creators who say what they mean. We’re starting with songs.">
 <meta name="twitter:image" content="[SITE URL]/assets/og-image.jpg">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>if (window.HTMLDialogElement) { document.documentElement.classList.add("has-menu"); }</script>
@@ -64,7 +64,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__main">
       <h1 class="hero__title" id="hero-title">Voices that <span class="nowrap"><svg class="wave wave--l" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></svg><em>resonate.</em><svg class="wave wave--r" viewBox="-8 0 36 56" aria-hidden="true" focusable="false"><g transform="translate(26 0) scale(-1 1)"><path d="M23 16 Q17 28 23 40" stroke-width="4.6"/><path d="M16 9 Q6 28 16 47" stroke-width="3.6" opacity="0.8"/><path d="M9 2 Q-5 28 9 54" stroke-width="2.6" opacity="0.55"/></g></svg></span></h1>
-      <p class="hero__lede lede">Pure Candor publishes songs, poetry, books, and podcasts from creators who say what they mean. We begin with music and grow from there.</p>
+      <p class="hero__lede lede">Pure Candor publishes creators who say what they mean. We’re starting with songs.</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="#catalog">See the work</a>
         <a class="btn btn--outline" href="for-creators.html">For creators →</a>
@@ -144,19 +144,19 @@
     </div>
   </section>
 
-  <!-- 4. What's next: one interest form for the formats that are not open yet -->
+  <!-- 4. After songs: asks which format visitors want. A question, not a promise: no format is listed as coming. -->
   <section aria-labelledby="next-title">
     <div class="next container">
       <div class="next__copy">
-        <h2 class="h3" id="next-title">What’s next</h2>
-        <p class="lede">Songs now. Poetry, books and podcasts next.</p>
+        <h2 class="h3" id="next-title">What do you want from us after songs?</h2>
+        <p class="lede">Tell us what you’d like to read or hear. Your answer helps us decide.</p>
       </div>
       <div class="next__side">
         <!-- Posts to the format-interest list only, segmented by "format". Never merged into the newsletter list. -->
         <form class="next__form" method="post" action="#" data-endpoint="TODO" data-list="format-interest" data-success="next-ok">
           <div class="field">
-            <label for="n-format">Tell me about</label>
-            <select class="select" id="n-format" name="format" aria-describedby="n-format-err"><option>Poetry</option><option>Books</option><option>Podcasts</option></select>
+            <label for="n-format">I’d like</label>
+            <select class="select" id="n-format" name="format" required aria-describedby="n-format-err"><option value="">Choose one</option><option>Poetry</option><option>Books</option><option>Podcasts</option></select>
             <span class="field-error" id="n-format-err" aria-live="polite"></span>
           </div>
           <div class="field next__email">
@@ -166,8 +166,8 @@
           </div>
           <button class="btn btn--ink" type="submit">Send</button>
         </form>
-        <p class="form-note" id="n-note">We’ll only use your email to tell you when this opens.</p>
-        <p class="form-success" id="next-ok" role="status" hidden>Thanks. We’ll tell you when this opens.</p>
+        <p class="form-note" id="n-note">We’ll only use your email to tell you if this opens.</p>
+        <p class="form-success" id="next-ok" role="status" hidden>Thanks. We’ll tell you if this opens.</p>
       </div>
     </div>
   </section>

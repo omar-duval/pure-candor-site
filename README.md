@@ -49,7 +49,7 @@ After attorney sign-off, delete that class from the `<body>` tag in `index.html`
 
 Tagged items:
 - Footer disclaimer (both pages)
-- For creators: the "One deal, in plain numbers." heading (it covers the table, the terms under it and the footnote); the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1 through 8, 10, and 12
+- For creators: the "One deal, in plain numbers." heading (it covers the table, the terms under it and the footnote); the What we do pitching item; the "What you keep" heading and every item in it; the age and rights checkbox; the submission notice; FAQ 1 through 9, and 11
 
 ## Header
 
@@ -135,31 +135,17 @@ Every unresolved item on the page is a yellow `<mark class="ph">`. Search the HT
 | Placeholder | Where |
 |---|---|
 | `[ONE-SENTENCE OFFER]` | For creators: hero |
-| `[ADMIN FEE BY PATH]` | For creators: paragraph under "Take on more, keep more."; paths table and cards, "Pure Candor earns" (Guided, Shared) |
-| `[ADMIN-ONLY FEE]` | Paths table and cards, "Pure Candor earns" (Self-directed) |
-| `[INCOME BASE]` | Paths table and cards: "Your share of [INCOME BASE]" and every "Pure Candor earns" cell |
-| `[X%]` (three) | Paths table and cards, "Your share" |
-| `[PATHS WITH PITCHING]` | "What our share pays for"; What we do, pitching item |
-| `[SERVICES BY PATH]` | "What our share pays for"; What we do, pitching item; "Pure Candor earns" (Shared) |
-| `[PURE CANDOR SPLIT / FEE SCHEDULE]` | Paths footnote; FAQ 2 |
-| `[RECOUPMENT TERMS]` | Paths footnote |
 | `[APPROVAL LIST]` | What we do, pitching item; What you keep, "Final say"; FAQ 4 |
 | `[OTHER SOCIETIES]` | What we do, registration item |
 | `[TERRITORIES]` | What we do, collection item |
-| `[REVERSION TERMS]` | What you keep, "A way home"; FAQ 1; FAQ 8 |
-| `[PERIOD]` | Step 3; What you keep, "A way home"; FAQ 11 |
-| `[COLLECTION PERIOD]` | FAQ 8 |
-| `[AUDIT TERMS]` | FAQ 11 |
-| `[PAYMENT TERMS]` | FAQ 11 |
-| `[FEE POLICY]` | FAQ 5 |
-| `[TERMS]` | FAQ 7 |
-| `[FORMAT TERMS]` | FAQ 9 |
-| `[AI POLICY]` | FAQ 10 (AI) |
-| `[REVIEW PERIOD]` | FAQ 12 |
-| `[X weeks]` | Step 1; "We listen or read" step; submission thank-you message; FAQ 13 (all "We aim to reply within") |
+| `[PERIOD]` | Step 3; FAQ 10 |
+| `[AUDIT TERMS]` | FAQ 10 |
+| `[PAYMENT TERMS]` | FAQ 10 |
+| `[AI POLICY]` | FAQ 9 (AI) |
+| `[REVIEW PERIOD]` | FAQ 11 |
+| `[X weeks]` | Step 1; "We listen" step; submission thank-you message; FAQ 12 (all "We aim to reply within") |
 | `[OTHER EXCLUSIONS]` | Fit section, "Not a fit right now" |
 | `[SUBMISSION TERMS: …]` | Submission notice under "Send my work" |
-| `[CONFIRM]` | Helper text under "What are you submitting?" |
 | `[CREDIT FORMAT]` (four) | Home, featured work and Selected works credits, e.g. "Lyrics: Channel'n · Music made with AI tools" for AI-assisted releases |
 | `[PUBLISHER OF RECORD]` (four) | Home, featured work and Selected works credits. Show "Pure Candor" only after the writer agreement is signed and the work is registered with Pure Candor as publisher |
 | `[WHY WE PUBLISHED IT]` | Home, featured work: one line on the song |
@@ -179,7 +165,7 @@ Also still to set:
 - The **License** links in Selected works are hidden (`hidden` attribute) until the writer agreement is signed. Remove `hidden` on each to show them.
 - **Listen** links and **Request the full catalog** point to `#` and carry `aria-disabled="true"`. Set each `href` and remove `aria-disabled` once the link exists. Nothing plays on this site.
 - "Coming soon" cards under **Numbers you can check** point to `#` and carry `aria-disabled="true"`. Replace each `href`, remove `aria-disabled` and the "Coming soon" tag.
-- Every form has `data-endpoint="TODO"`. The "What's next" form on the home page posts to one list, `data-list="format-interest"`, segmented by its `format` choice (Poetry, Books, Podcasts). That list must never be merged into the newsletter list or used for anything else. See the TODO at the top of `js/main.js` for what the backend must do.
+- Every form has `data-endpoint="TODO"`. The "What do you want from us after songs?" form on the home page posts to one list, `data-list="format-interest"`, segmented by its `format` choice (Poetry, Books, Podcasts). That list must never be merged into the newsletter list or used for anything else. The form collects emails, so it needs the Privacy page before it goes live. See the TODO at the top of `js/main.js` for what the backend must do.
 
 ## Pages not built
 
