@@ -114,12 +114,14 @@ Each image is one `<img>` tag. Replace the file (or change the `src`), then upda
 
 | File | Page | Shape | Alt text |
 |---|---|---|---|
-| `assets/covers/women-like-me.jpg` | Home, featured work (PC-001) | Square, 800 px | Cover art for Women Like Me |
-| `assets/covers/remind-me.jpg` | Home, Selected works (PC-002) | Square, 800 px | Cover art for Remind Me! |
-| `assets/covers/broken-cycles.jpg` | Home, Selected works (PC-003) | Square, 800 px | Cover art for Broken Cycles |
-| `assets/covers/our-biggest-mistake.jpg` | Home, Selected works (PC-004) | Square, 800 px | Cover art for Our Biggest Mistake |
+| `assets/covers/women-like-me.jpg` | Home, featured work (PC-002) | Square, 800 px | Cover art for Women Like Me |
+| `assets/covers/remind-me.jpg` | Home, Selected works (PC-003) | Square, 800 px | Cover art for Remind Me! |
+| `assets/covers/broken-cycles.jpg` | Home, Selected works (PC-004) | Square, 800 px | Cover art for Broken Cycles |
+| `assets/covers/our-biggest-mistake.jpg` | Home, Selected works (PC-001) | Square, 800 px | Cover art for Our Biggest Mistake |
 | `assets/creator-photo.jpg` | For creators, full-width photo band | Wide (21:7 on desktop, 4:3 on phones), 1600 px wide or larger | Hands writing lyrics in a notebook beside a pair of headphones |
 | `assets/og-image.jpg` | Social previews | 1200 × 630 | (Women Like Me cover, logo, "Featured work") |
+
+Catalog numbers (PC-001 and up) are Pure Candor's own reference numbers. They follow catalog order, not what is featured, and stay with a work once assigned. Show them as "Cat. no. PC-001" under the credit line, never on the cover art.
 
 `creator-photo.jpg` is the stand-in session photo from the design (1168 px wide, so slightly soft at full width). Replace it with a final photo at 1600 px or wider.
 
