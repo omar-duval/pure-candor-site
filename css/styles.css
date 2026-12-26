@@ -446,33 +446,46 @@ html.menu-open { overflow: hidden; }
 .steps h3 { margin-top: var(--space-3); font-size: 18px; font-weight: 600; }
 .steps p { margin-top: 6px; font-size: var(--text-small); color: var(--color-text-2); }
 
-/* ---------- Three paths ---------- */
-.paths-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.paths-intro { margin-top: 20px; max-width: 760px; font-size: 18px; color: var(--color-text-2); }
-.paths-table-wrap { margin-top: var(--space-6); display: none; }
-@media (min-width: 1024px) { .paths-table-wrap { display: block; } }
-.paths-table { width: 100%; border-collapse: collapse; font-size: var(--text-small); }
-.paths-table caption { text-align: left; }
-.paths-table th, .paths-table td { text-align: left; vertical-align: top; padding: 16px 20px; border-bottom: 1px solid var(--color-rule); }
-/* Color: cobalt header row, tint label column, the share row set larger */
-.paths-table thead > tr > * { background: var(--color-accent); color: var(--color-on-dark); border-bottom: 0; }
-.paths-table thead th { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1; padding-block: 22px 20px; }
-.paths-table tbody th { font-weight: 600; width: 18%; background: var(--color-tint); color: var(--color-ink); border-bottom-color: var(--color-paper); }
-.paths-table thead td { width: 18%; }
-.paths-table tbody td { color: var(--color-text-2); width: 27.33%; }
-.paths-table td + td { border-left: 1px solid var(--color-rule); }
-.paths-table .paths-table__share td { font-size: 20px; font-weight: 500; color: var(--color-ink); }
-.paths-table tbody tr:last-child > * { border-bottom: 2px solid var(--color-accent); }
-.path-cards { margin-top: var(--space-6); display: grid; gap: var(--space-5); }
-@media (min-width: 1024px) { .path-cards { display: none; } }
-.path-card { background: var(--color-tint); }
-.path-card h3 {
-  font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1;
-  background: var(--color-accent); color: var(--color-on-dark); padding: 20px var(--space-5) 18px;
-}
-.path-card dl { margin: 0; padding: 4px var(--space-5) var(--space-5); }
-.path-card dt { font-size: 14px; font-weight: 600; margin-top: var(--space-3); }
-.path-card dd { margin: 2px 0 0; font-size: var(--text-small); color: var(--color-text-2); }
+/* ---------- One deal ---------- */
+.deal-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); }
+.deal-intro { margin-top: 20px; max-width: 760px; font-size: 18px; color: var(--color-text-2); }
+.deal-name { display: block; font-family: var(--font-body); font-size: 19px; font-weight: 600; line-height: 1.35; }
+.deal-note { display: block; margin-top: var(--space-1); font-size: var(--text-small); font-weight: 400; color: var(--color-muted); }
+.deal-bar { display: block; margin-top: 14px; height: 8px; background: var(--color-rule-on-tint); }
+.deal-bar__fill { display: block; height: 100%; background: var(--color-accent); }
+.deal-bar__fill--100 { width: 100%; }
+.deal-bar__fill--85 { width: 85%; }
+.deal-bar__fill--80 { width: 80%; }
+.deal-bar__fill--70 { width: 70%; }
+/* 768px and up: one table. Phones: the same rows as stacked cards. */
+.deal-table { display: none; margin-top: 36px; width: 100%; border-collapse: collapse; }
+@media (min-width: 768px) { .deal-table { display: table; } }
+.deal-table caption { text-align: left; }
+.deal-table thead th { font-family: var(--font-display); font-weight: 400; font-size: 30px; line-height: 1; padding: 20px var(--space-5); text-align: right; background: var(--color-accent); color: var(--color-on-dark); }
+.deal-table thead th:first-child { width: 50%; text-align: left; }
+@media (max-width: 1023px) { .deal-table thead th { font-size: 22px; white-space: nowrap; } }
+@media (min-width: 1024px) { .deal-table thead th:first-child { width: 56%; } }
+.deal-table tbody th { padding: var(--space-5); text-align: left; border-bottom: 1px solid var(--color-rule); }
+.deal-table td { padding: var(--space-5); text-align: right; vertical-align: middle; font-family: var(--font-display); line-height: 1; border-bottom: 1px solid var(--color-rule); }
+.deal-table .deal-table__you { font-size: 64px; color: var(--color-accent); background: var(--color-tint); border-bottom-color: var(--color-rule-on-tint); }
+.deal-table .deal-table__us { font-size: 40px; color: var(--color-ink); }
+.deal-table tbody tr:last-child > * { border-bottom: 2px solid var(--color-accent); }
+.deal-cards { margin-top: var(--space-6); border-top: 2px solid var(--color-accent); }
+@media (min-width: 768px) { .deal-cards { display: none; } }
+.deal-card { padding-block: var(--space-5); border-bottom: 1px solid var(--color-rule); }
+.deal-card .deal-name { font-size: 18px; }
+.deal-card dl { margin: 14px 0 0; display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-4); }
+.deal-card dl > div:last-child { text-align: right; }
+.deal-card dt { font-size: 14px; color: var(--color-text-2); }
+.deal-card dd { margin: 0; font-family: var(--font-display); line-height: 1; }
+.deal-card .deal-card__you { font-size: 52px; color: var(--color-accent); }
+.deal-card .deal-card__us { font-size: 34px; }
+.deal-facts { margin-top: 40px; display: grid; gap: 28px; }
+@media (min-width: 640px) { .deal-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .deal-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.deal-facts > div { border-top: 2px solid var(--color-rule-strong); padding-top: 14px; }
+.deal-facts h3 { font-size: 18px; font-weight: 600; }
+.deal-facts p { margin-top: 6px; font-size: var(--text-small); color: var(--color-text-2); }
 .footnote { margin-top: var(--space-5); font-size: 14px; color: var(--color-muted); }
 
 /* ---------- Evidence ---------- */
@@ -565,9 +578,6 @@ html.menu-open { overflow: hidden; }
 .on-dark a:not(.btn):hover { color: var(--color-on-dark-2); }
 .on-accent .legal-flag { color: var(--color-flag-on-dark); }
 .on-accent a:not(.btn) { color: var(--color-on-dark); }
-.share-pays { margin-top: var(--space-6); padding: var(--space-5) 28px; background: var(--color-tint); border-left: 4px solid var(--color-accent); max-width: 880px; }
-.share-pays h3 { font-size: 18px; font-weight: 600; margin-bottom: var(--space-2); }
-.share-pays p { font-size: var(--text-small); color: var(--color-text-2); }
 fieldset.choice { border: 0; margin: 0; padding: 0; min-width: 0; }
 .choice legend { padding: 0; margin-bottom: 6px; }
 .choice__row { display: flex; flex-wrap: wrap; gap: var(--space-5); }

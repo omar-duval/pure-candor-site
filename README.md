@@ -49,7 +49,7 @@ After attorney sign-off, delete that class from the `<body>` tag in `index.html`
 
 Tagged items:
 - Footer disclaimer (both pages)
-- For creators: the three-path heading; the paragraph under it (fee sentence); "What our share pays for"; the paths footnote; the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1, 2, 3, 4, 5, 6, 8, 10, and 12
+- For creators: the "One deal, in plain numbers." heading (it covers the table, the terms under it and the footnote); the What we do pitching item; the "What you keep" heading and every item in it; the helper text under "What are you submitting?"; the age and rights checkbox; the submission notice; FAQ 1 through 8, 10, and 12
 
 ## Header
 
@@ -68,7 +68,7 @@ From the approved design:
 | `--color-ink` | `#111111` | Text, rules, dark band, dark buttons |
 | `--color-paper` | `#FFFFFF` | Page background |
 | `--color-accent` | `#2B37C9` | Cobalt: primary buttons, creators band, sound waves, live tags |
-| `--color-tint` | `#EEF0FC` | Tint bands (Selected works, Newsletter, Straight answers, Three steps, What we do / What you keep), "Not a fit" box, "What our share pays for" callout, cover fallback |
+| `--color-tint` | `#EEF0FC` | Tint bands (Selected works, Newsletter, Straight answers, Three steps, What we do / What you keep), "Not a fit" box, cover fallback |
 | `--color-tint-deep` | `#E4E8FA` | Featured-work panel in the home hero only |
 | `--color-text-2` | `#3A3A3A` | Secondary text |
 | `--color-muted` | `#595959` | Labels, captions, eyebrows, small print |
